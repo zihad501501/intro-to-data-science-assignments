@@ -1,0 +1,21 @@
+# Duplicate archives and nested duplicate copies in Assignment 1
+*.zip
+1/B220305012 data set/B220305012.ipynb
+1/B220305012 data set/B220305012.pdf
+
+# Python / Jupyter artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+.mplconfig/
+
+# Microsoft Office temporary lock files
+~$*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

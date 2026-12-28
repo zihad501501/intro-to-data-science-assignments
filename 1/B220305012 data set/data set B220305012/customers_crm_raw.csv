@@ -1,0 +1,1519 @@
+cust_id,full_name,age,annual_income_usd,membership_tier,preferred_channel,city,loyalty_card_linked_date,referral_promo_notes
+CUST-10958,Priya Jones,45,65577.62,Bronze,Mobile App,San Diego,,SUMMER_VIP
+CUST-10899,Dana Jackson,22,54540.87,Silver,Mobile App,San Antonio,2022-03-27,FLASH5
+CUST-11440,Liam Smith,22,87998.62,Bronze,Web Browser,Colorado Springs,2022-03-14,
+CUST-10361,Cameron Williams,29,58583.75,Silver,Web Browser,Boston,2025-07-08,
+CUST-11475,Drew Johnson,27,70375.66,Gold,Web Browser,Austin,2023-04-01,
+CUST-11123,Alex Martinez,60,59661.46,BRONZE,  web browser,Houston,2025-05-23,
+CUST-11089,Avery Hernandez,40,75585.93,Silver,Web Browser,Memphis,,FRIEND20
+CUST-10824,Robin Gonzalez,26,45407.34,Platinum,Web Browser,Houston,2025-03-29,
+CUST-11107,Sam Davis,32,,Gold,Mobile App,Portland,2025-08-27,
+CUST-10071,Ethan  Wilson,18,31324.05,Gold,Mobile App,Phoenix,2025-08-25,
+CUST-10316,Casey Anderson,41,129265.42,Bronze,In-Store,Philadelphia,2023-04-06,FRIEND20
+CUST-10404,Quinn Gonzalez,63,75147.47,Platinum,Web Browser,Atlanta,,SUMMER_VIP
+CUST-11245,Robin Garcia,43,64311.77,Bronze,Mobile App,Indianapolis,2023-07-21,FLASH5
+CUST-10253,Liam Gonzalez,25,47259.06,Bronze,Mobile App,Fresno,2023-05-15,
+CUST-10795, Sophia Martin,63,, gold ,Web Browser,Mesa,2022-08-28,
+CUST-10058,Jordan Jackson,38,85676.73,Silver,Web Browser,Los Angeles,2022-04-27,
+CUST-11472,Riley Wilson,62,154434.63,Bronze,Web Browser,Omaha,2025-03-02,
+CUST-11146,Noah Thomas,38,107247.99,Bronze,Web Browser,Las Vegas,2022-07-14,SUMMER_VIP
+CUST-10957,Jamie Miller,72,,Silver,Web Browser,Indianapolis,,WELCOME10
+CUST-11025,Taylor Rodriguez,36,116199.88,SILVER,Mobile App,Detroit,2024-11-16,
+CUST-10203,Cameron Lopez,24,83345.22,Bronze,In-Store,San Antonio,2022-10-23,
+CUST-10314,Quinn Martinez,45,46548.21,Bronze,Mobile App,Charlotte,2024-07-02,
+CUST-10614,Avery Brown,78,39671.74, silver ,Web Browser,Oklahoma City,2025-09-23,SUMMER_VIP
+CUST-10141,Jordan Johnson,50,59966.85,SILVER,Web Browser,Seattle,,
+CUST-10877,Emma Williams,42,39199.2,SILVER,Mobile App,Tucson,2025-09-07,
+CUST-10721,Jamie Johnson,45,40339.61,Bronze,Web Browser,Tulsa,2022-03-29,
+CUST-11240,Olivia Moore,,48979.43,Silver,Mobile App,Boston,,SUMMER_VIP
+CUST-10830,Alex Moore,39,47161.34, gold ,Mobile App,Louisville,2023-06-05,
+CUST-11191,Dana Rodriguez,52,57235.66, gold ,Web Browser,New Orleans,2022-12-21,
+CUST-11216,Ethan  Martinez,39,39856.57,Silver,Mobile App,Milwaukee,2024-02-04,
+CUST-10662,Drew Martinez,18,,Bronze,Mobile App,San Jose,,
+CUST-10469,Drew Hernandez,49,,Bronze,Mobile App,Houston,2022-03-28,
+CUST-10711,Taylor Brown,55,,Silver,Mobile App,Atlanta,2025-01-05,
+CUST-11023, Sophia Hernandez,22,31319.87,Silver,Web Browser,Milwaukee,,FRIEND20
+CUST-10178,Dana Martinez,34,53606.11,Bronze,Mobile App,Miami,,FLASH5
+CUST-10375,Jordan Miller,29,73395.61,Gold,Mobile App,Portland,2025-03-04,
+CUST-11375,Emma Hernandez,18,36125.6,Bronze,Web Browser,Austin,2025-05-19,FLASH5
+CUST-10424,Alex Jones,31,61152.34,Silver,Mobile App,Raleigh,,
+CUST-11032,Pat Wilson,56,87174.22,BRONZE,Web Browser,Sacramento,2023-08-03,
+CUST-10794,Dana Miller,34,65423.71,Silver,Mobile App,Raleigh,2022-07-31,
+CUST-10694,Ethan  Miller,41,75522.34,Silver,Web Browser,Chicago,2023-09-10,
+CUST-11068,Priya Moore,37,59811.07, silver ,Mobile App,Colorado Springs,2022-03-28,
+CUST-10769,Priya Gonzalez,45,62735.95,Bronze,Mobile App,New Orleans,,
+CUST-10331,Emma Martin,50,106320.29,Gold,Web Browser,Nashville,2023-04-07,
+CUST-10307,Alex Lopez,45,52373.94,Bronze,Mobile App,Fresno,2022-11-14,
+CUST-10318,Morgan Smith,41,52218.06,BRONZE,Web Browser,Louisville,2024-07-30,FLASH5
+CUST-10481,Sam Wilson,44,74305.85,Gold,Mobile App,Fresno,2023-08-31,
+CUST-10305,Ethan  Moore,34,40760.98,Silver,In-Store,New York,,
+CUST-10320,Robin Rodriguez,46,86127.76,Bronze,Web Browser,Portland,2023-06-17,
+CUST-10562,Sam Thomas,47,67108.67,Silver,Web Browser,Jacksonville,,
+CUST-10111,Priya Jackson,49,44513.35,Bronze,In-Store,Chicago,2022-12-09,
+CUST-10032,Quinn Anderson,43,49130.24,Bronze,Web Browser,Indianapolis,2023-10-28,
+CUST-10506,Quinn Gonzalez,44,102398.03,Silver,Mobile App,Nashville,2024-01-02,
+CUST-10530,Liam Rodriguez,25,57754.12,Silver,Mobile App,San Jose,,
+CUST-10789,Priya Martinez,73,57381.96,BRONZE,Mobile App,Minneapolis,2024-08-02,
+CUST-10261,Olivia Lopez,,110388.72,Gold,  in-store,San Diego,2024-10-02,
+CUST-10723,Liam Thomas,28,47235.06,Silver,Mobile App,San Francisco,2022-11-26,
+CUST-10154,Dana Williams,31,80927.25,Silver,Mobile App,Austin,,
+CUST-11397,Dana Wilson,34,44375.67,Silver,Web Browser,Raleigh,,
+CUST-10739,Dana Williams,53,86048.45,Bronze,  mobile app,Chicago,2025-09-19,
+CUST-10903,Cameron Taylor,43,51731.13,Gold,Web Browser,Albuquerque,2023-09-23,
+CUST-11396,Ethan  Anderson,54,150952.26,Silver,Web Browser,New Orleans,,
+CUST-10193,Riley Jackson,76,97437.84,Gold,Web Browser,Denver,2025-02-15,
+CUST-10148,Pat Lopez,32,42122.67,Bronze,Mobile App,Phoenix,,
+CUST-11492,Emma Taylor,,45122.06,Platinum,Mobile App,Milwaukee,2024-02-25,
+CUST-10852,Liam Martinez,43,75499.16,Gold,Web Browser,Oklahoma City,2022-06-16,FLASH5
+CUST-11101,Robin Williams,44,133485.97,BRONZE,Mobile App,Raleigh,2023-11-24,WELCOME10
+CUST-10363,Jordan Gonzalez,,31554.25,Silver,  mobile app,Dallas,2025-03-05,
+CUST-10488,Morgan Gonzalez,53,19101.11,Bronze,  mobile app,San Francisco,,
+CUST-10151,Emma Rodriguez,18,67842.7,Gold,Mobile App,Charlotte,,FLASH5
+CUST-10420,Taylor Jackson,54,47146.41, platinum ,Web Browser,Wichita,2024-04-13,
+CUST-10948,Alex Martinez,18,48769.87,Gold,Web Browser,New Orleans,,
+CUST-10519,Quinn Smith,32,70096.47,Gold,Web Browser,Albuquerque,2024-09-10,
+CUST-10652,Jordan Martinez,41,92075.37,Bronze,Web Browser,Memphis,,SUMMER_VIP
+CUST-10745,Olivia Jackson,43,65060.8,Silver,In-Store,Austin,2025-03-21,SUMMER_VIP
+CUST-11467,Robin Taylor,,70938.81,Platinum,Web Browser,Denver,2024-04-23,FLASH5
+CUST-10263, Sophia Johnson,45,45899.01,Gold,Mobile App,San Diego,,
+CUST-11493,Casey Moore,39,62178.06,Bronze,Mobile App,Austin,2022-09-08,FLASH5
+CUST-10910,Taylor Moore,36,67794.11,Silver,Mobile App,Indianapolis,2022-07-11,
+CUST-10010,Quinn Garcia,38,35626.87,Silver,Mobile App,Phoenix,,
+CUST-10834,Morgan Lopez,32,36279.54,GOLD,Mobile App,Columbus,2025-10-22,
+CUST-11424,Jordan Thomas,31,43696.53,GOLD,Mobile App,Tucson,,
+CUST-10716,Riley Martinez,20,51733.58,Silver,Mobile App,Portland,2023-01-11,FRIEND20
+CUST-11202,Emma Moore,,104279.21,Silver,Mobile App,Indianapolis,2023-08-11,
+CUST-10987,Emma Martinez,40,31554.22,Bronze,Web Browser,San Jose,,SUMMER_VIP
+CUST-10612,Dana Rodriguez,18,54738.82,Bronze,In-Store,San Jose,2025-07-01,
+CUST-10133,Emma Moore,24,116197.63,Bronze,Mobile App,Jacksonville,2023-01-02,FLASH5
+CUST-10351,Cameron Martin,31,57195.36,Silver,Mobile App,Denver,2025-08-10,WELCOME10
+CUST-10580,Ethan  Brown,43,41907.22,Silver,Mobile App,Louisville,,
+CUST-11416,Alex Martin,18,85081.28,Silver,Mobile App,Tulsa,,
+CUST-11175,Liam Brown,45,91307.58,Bronze,  web browser,Houston,2024-04-25,FLASH5
+CUST-10872,Olivia Williams,29,51435.33,Bronze,Web Browser,Boston,2023-10-31,
+CUST-10084,Robin Brown,49,64412.37,Silver,Web Browser,Colorado Springs,,SUMMER_VIP
+CUST-10373,Morgan Jones,55,33741.85,Bronze,Mobile App,Phoenix,2022-11-13,
+CUST-10906,Drew Miller,37,74672.37,Gold,Web Browser,Tulsa,,WELCOME10
+CUST-10667,Taylor Miller,47,97930.58,Bronze,In-Store,Raleigh,2022-10-21,
+CUST-10708,Olivia Williams,38,65890.11,Silver,Web Browser,Minneapolis,,
+CUST-10073,Casey Gonzalez,39,85230.8,Silver,In-Store,Memphis,2024-10-07,FLASH5
+CUST-10536,Jamie Smith,42,62825.08,Bronze,Web Browser,San Diego,2022-06-27,
+CUST-11213,Sam Williams,45,38446.26,Bronze,Web Browser,Fresno,2023-09-02,
+CUST-10009,Cameron Martin,62,57949.03,Silver,  web browser,Atlanta,2025-04-03,
+CUST-10817,Pat Miller,46,54403.64,Bronze,  mobile app,Colorado Springs,,
+CUST-10332,Drew Miller,72,44166.51,Silver,Mobile App,Memphis,2024-02-12,
+CUST-10960,Priya Anderson,41,174114.02,Silver,Web Browser,Tucson,2024-05-22,
+CUST-11364,Sam Wilson,42,,Bronze,Mobile App,Louisville,,
+CUST-10854,Maya Lopez,43,100768.41,BRONZE,  web browser,Dallas,,
+CUST-10743,Maya Rodriguez,40,64676.3,Platinum,Web Browser,Charlotte,2023-12-12,
+CUST-10861,Morgan Gonzalez,44,40575.36,Silver,Mobile App,Fresno,2025-02-18,
+CUST-10077,Taylor Lopez,52,55482.47,Bronze,Web Browser,Boston,,
+CUST-11447,Emma Gonzalez,43,86149.57,BRONZE,Mobile App,Omaha,,
+CUST-11084,Jordan Miller,39,60044.79,Bronze,Web Browser,San Antonio,,
+CUST-10453,Olivia Lopez,52,45143.23,Gold,Mobile App,Tulsa,2023-08-20,WELCOME10
+CUST-10300,Liam Martinez,28,,Silver,In-Store,New York,2025-07-30,
+CUST-10815,Pat Moore,49,100087.18,Silver,  mobile app,Raleigh,,
+CUST-10076,Casey Smith,41,102436.88,Bronze,Web Browser,Miami,,
+CUST-10020,Casey Wilson,46,102616.47,Silver,Web Browser,Mesa,,
+CUST-11152,Taylor Rodriguez,24,36513.2,GOLD,Mobile App,Austin,2022-04-15,SUMMER_VIP
+CUST-11297,Olivia Jones,49,48296.83,Gold,Web Browser,Raleigh,2024-09-28,
+CUST-11291,Maya Gonzalez,57,74604.78,PLATINUM,Mobile App,Raleigh,,
+CUST-10884,Quinn Gonzalez,32,105470.96,Silver,Web Browser,Tucson,,FRIEND20
+CUST-11346,Quinn Rodriguez,23,30407.0,Silver,Web Browser,Louisville,2024-06-12,
+CUST-11186,Drew Lopez,32,65010.78, bronze ,Mobile App,Atlanta,2024-09-29,FLASH5
+CUST-11010,Jordan Anderson,35,53271.91,Silver,Mobile App,Oklahoma City,2022-04-07,
+CUST-11268,Jamie Brown,28,52714.75, silver ,Web Browser,Kansas City,2025-03-23,WELCOME10
+CUST-10219,Robin Brown,,90630.61,Gold,Mobile App,San Antonio,2022-12-16,
+CUST-10217,Taylor Taylor,45,113987.05,Gold,Web Browser,Austin,2024-01-24,
+CUST-10732,Pat Hernandez,53,44834.08,Silver,In-Store,San Diego,2023-01-20,
+CUST-10863,Priya Gonzalez,34,108442.21,Bronze,  web browser,Mesa,2025-09-02,
+CUST-11054,Casey Davis,51,57784.46,Silver,  in-store,Wichita,2025-04-13,
+CUST-10112,Pat Moore,29,80045.73,Bronze,Mobile App,New York,,
+CUST-10714,Maya Martin,78,51975.89,Silver,Mobile App,Colorado Springs,,
+CUST-10806,Alex Garcia,38,41951.71,Bronze,Web Browser,Columbus,,
+CUST-10591,Priya Smith,55,75635.03,Silver,Mobile App,Dallas,2022-08-01,WELCOME10
+CUST-10897,Drew Martinez,43,85322.7,Silver,Mobile App,Miami,,
+CUST-10057,Morgan Taylor,43,78538.84,Bronze,Web Browser,Portland,,
+CUST-10384,Cameron Hernandez,,,Silver,Web Browser,New York,2024-08-30,
+CUST-10964,Riley Martinez,18,74666.88,Bronze,Mobile App,Fort Worth,2022-09-06,WELCOME10
+CUST-10176, Sophia Johnson,44,98723.88,Gold,Web Browser,Denver,2023-06-20,
+CUST-10333, Sophia Martinez,29,22852.16,Gold,Mobile App,Philadelphia,,WELCOME10
+CUST-10630,Jordan Davis,56,87540.4,Bronze,Web Browser,Fresno,2023-09-28,
+CUST-11497,Alex Taylor,37,42550.01,Gold,  mobile app,Louisville,,FLASH5
+CUST-11039,Pat Jones,29,57336.82,Silver,Web Browser,Nashville,,
+CUST-11312,Olivia Wilson,50,22470.64,Silver,Mobile App,Indianapolis,2024-07-06,FRIEND20
+CUST-10658,Cameron Jones,46,88789.92,Bronze,  mobile app,San Francisco,2022-03-19,
+CUST-11102,Cameron Garcia,38,39566.28,Bronze,Web Browser,Phoenix,2022-07-22,
+CUST-11481,Liam Wilson,44,74736.34,Bronze,Mobile App,San Antonio,2022-11-15,
+CUST-10211,Quinn Davis,18,70841.46, gold ,Mobile App,Portland,2024-11-26,
+CUST-11399,Cameron Davis,,207867.99,Silver,Web Browser,Seattle,2025-04-15,
+CUST-11247,Dana Anderson,39,100294.03,Gold,Mobile App,Boston,2024-02-29,
+CUST-10922,Ethan  Gonzalez,18,65105.1,BRONZE,Web Browser,Kansas City,2022-04-28,
+CUST-10792,Jamie Williams,18,157891.91,Silver,In-Store,Philadelphia,2023-01-11,FRIEND20
+CUST-11406,Taylor Moore,33,52758.25,Gold,  in-store,Wichita,,WELCOME10
+CUST-10204,Jordan Moore,49,127455.5,Silver,Mobile App,Indianapolis,,
+CUST-10950,Robin Gonzalez,35,30727.72,Bronze,In-Store,Tulsa,,
+CUST-11223,Olivia Davis,27,34226.82,Silver,In-Store,Mesa,,WELCOME10
+CUST-10780,Jordan Jones,47,50821.65,Silver,In-Store,Tucson,,
+CUST-10294,Emma Lopez,46,83289.71,Bronze,Web Browser,Boston,2022-11-01,FLASH5
+CUST-10938,Quinn Williams,48,95349.26,Gold,Mobile App,Colorado Springs,2025-02-16,
+CUST-10322,Maya Brown,36,54157.21,Gold,  in-store,Los Angeles,2025-01-16,WELCOME10
+CUST-10969,Pat Wilson,41,48259.54,Silver,Web Browser,Seattle,2025-09-27,
+CUST-10449,Jordan Gonzalez,47,126667.98,Gold,Mobile App,Miami,2025-01-13,
+CUST-11374,Taylor Wilson,,58450.57,Silver,In-Store,Chicago,,
+CUST-10992,Taylor Taylor,37,40196.54,Bronze,Web Browser,Phoenix,2022-04-27,
+CUST-10325,Alex Lopez,39,20207.49,Silver,Mobile App,Las Vegas,,
+CUST-10105,Casey Jackson,62,47902.83,GOLD,In-Store,Mesa,2023-02-01,WELCOME10
+CUST-10357,Riley Lopez,18,62718.65,Bronze,In-Store,Kansas City,2025-06-26,FRIEND20
+CUST-11477,Drew Smith,70,46418.92,Bronze,Web Browser,Los Angeles,,
+CUST-11421,Emma Jones,,48987.48,Bronze,Mobile App,Houston,2024-09-21,
+CUST-11370,Olivia Lopez,55,94233.31,Silver,Mobile App,New Orleans,2024-01-19,FLASH5
+CUST-10343,Taylor Miller,35,27938.77,Gold,Web Browser,New York,,
+CUST-11194,Casey Martinez,48,127676.25,Bronze,Mobile App,Mesa,,
+CUST-11450,Maya Thomas,22,31904.61,Gold,  web browser,Detroit,2023-03-30,WELCOME10
+CUST-10736,Liam Hernandez,24,34633.79,Bronze,Web Browser,Fort Worth,,
+CUST-11185,Dana Miller,38,49564.74,Silver,In-Store,Raleigh,2022-08-05,SUMMER_VIP
+CUST-10994, Sophia Wilson,41,30521.46,Silver,Mobile App,San Diego,2024-08-03,FLASH5
+CUST-10970,Ethan  Gonzalez,26,62780.69,Silver,Web Browser,Albuquerque,,
+CUST-10606,Emma Lopez,,41035.58,Gold,Mobile App,Sacramento,2025-03-05,
+CUST-10596,Jamie Williams,62,126377.03,Bronze,Web Browser,Milwaukee,2022-10-28,
+CUST-10531, Sophia Taylor,40,73184.03, bronze ,Mobile App,San Diego,,WELCOME10
+CUST-11334,Drew Anderson,43,72941.54,Silver,  web browser,San Francisco,2022-06-20,
+CUST-10246,Avery Jackson,48,50438.69, silver ,Web Browser,Cleveland,2024-03-11,
+CUST-10919,Priya Rodriguez,18,80473.27,Silver,Web Browser,Detroit,2022-08-03,WELCOME10
+CUST-10395,Drew Martinez,47,102044.42,Gold,Mobile App,Miami,2022-08-10,
+CUST-10543,Avery Hernandez,30,36833.1,Bronze,Mobile App,Kansas City,2022-09-09,
+CUST-11311,Sam Moore,26,86826.18,Bronze,Mobile App,Sacramento,2024-06-17,
+CUST-10952,Alex Gonzalez,18,38536.3,Silver,Web Browser,New York,2023-11-28,
+CUST-10247,Jordan Smith,32,82557.53,Silver,Mobile App,Sacramento,2025-06-24,
+CUST-11199,Priya Wilson,19,113789.58,Silver,Mobile App,Atlanta,2025-10-15,
+CUST-11142,Dana Thomas,52,33359.93,Bronze,Web Browser,Albuquerque,2023-09-04,
+CUST-10687,Drew Martinez,29,69831.58,Silver,In-Store,Oklahoma City,2023-02-07,
+CUST-10166,Jamie Hernandez,,70519.02,Silver,Mobile App,Atlanta,2022-08-21,
+CUST-10341,Olivia Williams,,47065.55,Silver,  mobile app,Nashville,2025-07-23,
+CUST-10120,Pat Wilson,51,57203.4,Bronze,Mobile App,Memphis,,
+CUST-11182,Noah Jackson,26,107402.87,Bronze,Mobile App,Fresno,2024-05-09,
+CUST-11408,Quinn Taylor,45,44900.77,Bronze,Mobile App,New York,,SUMMER_VIP
+CUST-10975,Noah Thomas,38,59069.02,Bronze,Mobile App,Houston,2023-09-26,
+CUST-10954,Riley Johnson,41,114188.67,Bronze,Mobile App,Phoenix,,WELCOME10
+CUST-10044,Priya Anderson,,29442.12,Silver,In-Store,Omaha,,
+CUST-11086, Sophia Anderson,45,53909.46,Gold,Web Browser,Minneapolis,2023-04-16,
+CUST-11309,Olivia Williams,46,43662.48, gold ,Mobile App,Indianapolis,2024-05-19,
+CUST-10771,Olivia Lopez,,78271.09,Silver,Mobile App,Las Vegas,2022-05-05,
+CUST-10196,Morgan Taylor,50,84716.68, bronze ,Mobile App,Fort Worth,2022-05-13,FRIEND20
+CUST-11434,Maya Garcia,39,60528.98,Silver,Mobile App,Dallas,2022-10-02,
+CUST-10289,Robin Anderson,26,40117.72,Gold,Mobile App,Denver,2025-02-19,
+CUST-10016,Dana Williams,36,,Bronze,In-Store,Philadelphia,2024-07-16,
+CUST-11271,Priya Taylor,28,77600.82, gold ,Mobile App,Milwaukee,2022-07-06,FRIEND20
+CUST-10301,Noah Miller,30,51648.37,Silver,Mobile App,Atlanta,2023-09-12,
+CUST-10911,Drew Williams,18,52928.68,Silver,In-Store,Louisville,2023-01-19,
+CUST-10510,Quinn Garcia,28,35905.75, bronze ,In-Store,Columbus,,
+CUST-10462,Drew Martin,36,54202.89,Bronze,Web Browser,Milwaukee,2023-02-22,
+CUST-10671,Liam Hernandez,44,127253.06,Silver,Web Browser,Oklahoma City,2022-07-24,
+CUST-10460,Taylor Smith,20,83271.79,Bronze,Web Browser,Oklahoma City,2022-11-13,FRIEND20
+CUST-10422,Jamie Lopez,65,73675.39,Platinum,Mobile App,Oklahoma City,2024-08-31,
+CUST-11471,Alex Williams,53,35782.51,Bronze,Mobile App,Indianapolis,,FLASH5
+CUST-11284,Morgan Rodriguez,29,57902.43,Bronze,Mobile App,San Diego,2025-05-20,SUMMER_VIP
+CUST-11305,Maya Garcia,62,,Bronze,Mobile App,Seattle,,FRIEND20
+CUST-10042,Cameron Hernandez,50,90336.03,Silver,Mobile App,Mesa,,
+CUST-11021,Morgan Thomas,54,63195.75,Silver,Mobile App,San Antonio,2025-08-13,
+CUST-10123,Priya Hernandez,39,67625.93,Bronze,  mobile app,Omaha,,WELCOME10
+CUST-11342,Jordan Gonzalez,26,67397.37,Platinum,Web Browser,Milwaukee,,
+CUST-10791, Sophia Taylor,53,38369.51,Gold,  mobile app,Omaha,2024-06-18,
+CUST-10222,Ethan  Williams,48,85571.58,Silver,In-Store,Austin,2024-09-20,
+CUST-11007,Liam Lopez,44,53112.08,Bronze,Web Browser,Atlanta,,
+CUST-10411,Olivia Garcia,155,56299.4,Silver,Web Browser,Kansas City,2023-02-12,
+CUST-10842,Avery Hernandez,33,34788.05,Silver,Mobile App,Wichita,,
+CUST-11339,Priya Brown,51,76924.2,Bronze,Web Browser,Milwaukee,2022-04-06,
+CUST-10117,Liam Davis,58,38953.1,Gold,Web Browser,Cleveland,2025-01-19,
+CUST-11097,Dana Thomas,36,37439.15,Bronze,Mobile App,Las Vegas,2023-11-09,
+CUST-10279,Olivia Brown,41,77490.4,Gold,  mobile app,Cleveland,,
+CUST-10436,Quinn Thomas,25,121469.41,Gold,Web Browser,Austin,2025-03-18,SUMMER_VIP
+CUST-10760, Sophia Jones,46,69414.07,Bronze,Mobile App,Omaha,,
+CUST-10574,Priya Rodriguez,55,78831.33,Bronze,Web Browser,Philadelphia,2022-07-11,FRIEND20
+CUST-11215,Olivia Miller,24,112218.9,Bronze,In-Store,Fort Worth,2024-11-26,
+CUST-10400,Sam Jackson,38,108078.68,Silver,  in-store,Baltimore,2024-04-04,FLASH5
+CUST-11337,Noah Thomas,40,42293.28,Silver,Web Browser,Atlanta,2023-03-02,
+CUST-11357,Casey Jones,69,39557.35,Bronze,Web Browser,New Orleans,2023-06-13,
+CUST-10379,Robin Brown,53,172321.02,Silver,Mobile App,Las Vegas,,
+CUST-10870,Casey Hernandez,27,54075.36,Bronze,Web Browser,New Orleans,,SUMMER_VIP
+CUST-11429, Sophia Anderson,,74785.61,Gold,In-Store,San Diego,,
+CUST-10999,Liam Brown,24,39511.61,Gold,Web Browser,Dallas,2024-11-12,WELCOME10
+CUST-11491,Avery Jackson,51,82519.13,Bronze,Web Browser,Cleveland,2022-06-02,
+CUST-10733,Priya Lopez,40,98968.28,Platinum,In-Store,Seattle,2024-12-27,
+CUST-10603,Quinn Hernandez,55,,Silver,Mobile App,Los Angeles,,FLASH5
+CUST-10946,Priya Smith,43,92714.66,Silver,In-Store,Omaha,2025-02-09,FLASH5
+CUST-10140,Dana Taylor,25,61109.4,Silver,Web Browser,Miami,,
+CUST-10857,Ethan  Jones,51,66728.78,Bronze,Mobile App,Oklahoma City,,
+CUST-10427,Robin Lopez,29,38085.42,Platinum,Mobile App,Oklahoma City,2024-09-22,
+CUST-10293,Morgan Jones,55,46745.32,Silver,Web Browser,Detroit,,
+CUST-10142,Quinn Miller,43,77906.87,Silver,Web Browser,Cleveland,2023-12-26,
+CUST-11473,Jamie Hernandez,21,47669.51,Bronze,Mobile App,Omaha,2023-09-07,SUMMER_VIP
+CUST-10388,Casey Garcia,38,63040.68,Bronze,In-Store,Dallas,2023-05-16,
+CUST-11313,Liam Smith,51,,Bronze,In-Store,Louisville,2024-03-05,
+CUST-10046,Jordan Hernandez,44,68233.24,Silver,Mobile App,Cleveland,,
+CUST-10787,Noah Wilson,61,68382.61,Gold,Web Browser,Chicago,,
+CUST-10693, Sophia Williams,52,76015.04,Silver,  mobile app,Minneapolis,,SUMMER_VIP
+CUST-11058,Taylor Davis,48,68938.65,Platinum,In-Store,Omaha,2024-04-03,SUMMER_VIP
+CUST-11459,Liam Smith,47,81800.73,Gold,Mobile App,Raleigh,2025-04-11,
+CUST-11140,Sam Jackson,46,143623.6,Silver,Web Browser,Oklahoma City,,SUMMER_VIP
+CUST-10286,Priya Martinez,,39559.06,Bronze,Mobile App,San Diego,2022-08-31,FLASH5
+CUST-10425,Alex Smith,25,143196.79,Bronze,In-Store,Louisville,2023-09-21,
+CUST-10232,Avery Martinez,45,157442.79,Gold,Web Browser,Tulsa,2025-08-24,
+CUST-11390,Drew Martinez,44,60054.91,Silver,In-Store,Seattle,2023-06-27,
+CUST-10378,Priya Moore,23,39915.38,Bronze,Web Browser,Miami,2022-07-25,SUMMER_VIP
+CUST-10348,Alex Garcia,65,54233.4,Bronze,Web Browser,New York,2023-03-07,
+CUST-10613,Cameron Gonzalez,52,47309.56,Bronze,Mobile App,Milwaukee,,
+CUST-10706,Taylor Garcia,46,19191.65,Bronze,Mobile App,Cleveland,,
+CUST-11003,Liam Wilson,46,40855.05,Silver,Web Browser,Jacksonville,2024-08-06,FLASH5
+CUST-11263,Alex Johnson,34,35478.21,Bronze,  mobile app,Portland,,
+CUST-10805,Casey Gonzalez,41,51524.05,BRONZE,Web Browser,Dallas,2025-06-18,
+CUST-10263, Sophia Johnson,45,45899.01,Gold,Mobile App,San Diego,,
+CUST-11266, Sophia Moore,18,65236.14,Silver,Mobile App,Portland,2023-01-07,
+CUST-11317,Pat Jackson,32,31659.53,Bronze,Web Browser,Kansas City,2025-02-07,
+CUST-10737,Pat Garcia,31,57263.99,Gold,Mobile App,San Antonio,2023-11-10,
+CUST-10200,Alex Johnson,32,,Silver,Mobile App,Columbus,,
+CUST-11251,Robin Rodriguez,39,49031.15,Gold,Mobile App,San Francisco,2023-10-05,FRIEND20
+CUST-10385,Morgan Johnson,50,44502.2,Silver,Web Browser,Dallas,,
+CUST-10443,Liam Jones,44,40174.68,Silver,  in-store,San Diego,,
+CUST-10876,Riley Jackson,,64406.77,Silver,Mobile App,Louisville,2022-07-23,FLASH5
+CUST-11128,Noah Garcia,48,38233.84,Gold,Mobile App,Tulsa,2022-03-20,FLASH5
+CUST-10868,Cameron Taylor,36,,GOLD,Web Browser,Tucson,2023-03-13,SUMMER_VIP
+CUST-10945,Cameron Hernandez,,50757.63,Bronze,Web Browser,Portland,2024-12-03,
+CUST-10639,Riley Taylor,45,64381.12,Silver,Mobile App,San Jose,2022-08-30,FRIEND20
+CUST-11190,Noah Brown,34,122879.45,Bronze,Web Browser,Charlotte,,
+CUST-10002,Maya Hernandez,42,,Gold,Web Browser,San Jose,2024-06-14,
+CUST-10434,Drew Jackson,25,26612.02,Silver,Mobile App,Chicago,2023-05-15,
+CUST-10368,Dana Smith,25,75807.11,PLATINUM,Web Browser,Atlanta,2025-07-05,
+CUST-10433, Sophia Taylor,29,113224.27,Bronze,Mobile App,New York,2023-02-11,FLASH5
+CUST-11273,Sam Jones,35,33029.46,Platinum,  web browser,Houston,,
+CUST-10885,Pat Hernandez,30,50953.98,Bronze,Mobile App,Oklahoma City,,
+CUST-10318,Morgan Smith,41,52218.06,BRONZE,Web Browser,Louisville,2024-07-30,FLASH5
+CUST-10838,Casey Jones,43,102987.21,Silver,Web Browser,Phoenix,,
+CUST-10573,Olivia Lopez,,103759.48,Silver,Mobile App,San Antonio,2023-04-17,SUMMER_VIP
+CUST-11113,Robin Hernandez,28,35191.89,Bronze,Mobile App,San Francisco,2023-02-24,WELCOME10
+CUST-10839,Casey Davis,,53219.52,Bronze,Mobile App,Raleigh,,
+CUST-11371,Avery Martinez,,35464.97,Gold,Web Browser,Wichita,2023-01-20,
+CUST-11153,Sam Wilson,30,26269.97,Silver,Mobile App,Miami,2023-09-29,
+CUST-11326, Sophia Johnson,56,33753.17,Silver,  mobile app,Tulsa,2024-09-27,
+CUST-11144,Priya Rodriguez,18,,Bronze,Mobile App,Indianapolis,2022-05-24,
+CUST-11046, Sophia Gonzalez,18,69266.38,PLATINUM,Web Browser,New Orleans,,
+CUST-11437,Pat Rodriguez,38,57486.61,SILVER,Web Browser,Dallas,2023-01-23,
+CUST-11366,Maya Brown,21,96121.84,Gold,Mobile App,San Antonio,2025-03-14,SUMMER_VIP
+CUST-11301,Drew Johnson,34,49224.75,Gold,Mobile App,Los Angeles,,
+CUST-11132,Liam Martin,59,54979.35,Silver,Mobile App,San Jose,2025-05-19,
+CUST-11104, Sophia Lopez,26,105833.66,Silver,Mobile App,Fresno,2025-03-04,SUMMER_VIP
+CUST-11163,Priya Taylor,42,38533.94,Platinum,Mobile App,Fort Worth,,
+CUST-10069,Jamie Jackson,18,67343.98, silver ,Mobile App,Dallas,2023-04-11,
+CUST-11030,Cameron Thomas,28,47263.02, gold ,Mobile App,San Diego,,SUMMER_VIP
+CUST-10730,Jordan Rodriguez,38,113057.2,Bronze,  mobile app,Austin,2024-10-03,FRIEND20
+CUST-10525,Pat Smith,40,69979.51,Bronze,Web Browser,Louisville,2024-12-14,FRIEND20
+CUST-11221,Priya Johnson,41,77655.24,Silver,Mobile App,Jacksonville,2025-03-16,SUMMER_VIP
+CUST-11005,Morgan Williams,,62927.96,Silver,In-Store,Portland,,
+CUST-11177,Robin Brown,48,87015.68,Platinum,Mobile App,Miami,2022-05-30,
+CUST-11009,Olivia Taylor,30,109614.85,Silver,  web browser,Houston,2022-06-09,
+CUST-10610,Jordan Jackson,41,69684.61,Silver,Web Browser,Colorado Springs,2025-10-02,FLASH5
+CUST-10260,Maya Anderson,36,121313.53,Bronze,Mobile App,Raleigh,2025-02-01,
+CUST-10850,Maya Thomas,37,70629.46,Silver,  web browser,Seattle,,
+CUST-10971,Noah Martin,41,89534.06,Platinum,Mobile App,San Diego,2024-06-22,
+CUST-10802,Cameron Brown,42,134120.38,Gold,Web Browser,Oklahoma City,,SUMMER_VIP
+CUST-10291,Liam Wilson,38,61077.07,Silver,In-Store,Nashville,2023-10-26,
+CUST-10114,Robin Thomas,40,25524.19,Gold,  web browser,Austin,2022-12-30,
+CUST-10540,Priya Moore,37,36317.12,Bronze,Mobile App,Tulsa,2025-02-20,SUMMER_VIP
+CUST-11141,Noah Wilson,18,,Gold,Mobile App,Raleigh,,
+CUST-11069,Ethan  Garcia,36,65785.11,Bronze,Mobile App,Milwaukee,2022-06-17,
+CUST-11446,Riley Garcia,26,87683.68,Silver,Mobile App,Philadelphia,2023-11-20,SUMMER_VIP
+CUST-10336,Emma Jones,59,71162.06,Platinum,Mobile App,Oklahoma City,2025-02-07,
+CUST-10297,Alex Lopez,,35153.43,Silver,In-Store,San Jose,2023-06-11,
+CUST-10756,Robin Jones,,62520.95,Bronze,Mobile App,Las Vegas,,
+CUST-10051,Liam Lopez,53,78972.98,Silver,In-Store,Atlanta,2023-03-15,FLASH5
+CUST-10135,Maya Wilson,,,Gold,  mobile app,Albuquerque,,WELCOME10
+CUST-10619, Sophia Lopez,41,,Bronze,Mobile App,San Francisco,2023-08-23,WELCOME10
+CUST-10752,Casey Taylor,,,Silver,Web Browser,Denver,,
+CUST-11134,Taylor Garcia,27,,Bronze,Mobile App,Charlotte,2025-05-08,
+CUST-11135,Drew Wilson,35,60448.01,Silver,Mobile App,Phoenix,,
+CUST-11244,Jordan Davis,32,44248.39,Bronze,Mobile App,Atlanta,2025-05-02,
+CUST-10250,Jordan Taylor,52,58093.11,Gold,Web Browser,Boston,,
+CUST-11078,Drew Moore,43,,Silver,Web Browser,Minneapolis,2022-04-03,SUMMER_VIP
+CUST-10159,Sam Williams,56,25040.87,Bronze,Web Browser,Phoenix,2024-10-26,SUMMER_VIP
+CUST-10428,Sam Hernandez,47,62566.34,Bronze,In-Store,Atlanta,2025-04-18,
+CUST-10187,Dana Thomas,53,,Bronze,Mobile App,Austin,2023-11-19,
+CUST-11433, Sophia Johnson,27,49237.06,Bronze,Web Browser,Omaha,,WELCOME10
+CUST-10340,Cameron Martin,47,35455.12,Platinum,Mobile App,Los Angeles,2024-01-11,
+CUST-10008,Avery Jackson,24,44355.77, bronze ,Web Browser,Kansas City,2024-05-16,SUMMER_VIP
+CUST-10726,Riley Garcia,,66332.22,Bronze,In-Store,Omaha,,SUMMER_VIP
+CUST-11000,Robin Jackson,59,151115.07,Bronze,Web Browser,Louisville,,FLASH5
+CUST-10535,Jordan Martin,48,59810.38,Bronze,Web Browser,Fresno,2023-07-26,
+CUST-11285,Ethan  Lopez,55,122352.0,Gold,Web Browser,San Diego,,FLASH5
+CUST-10891,Jordan Martin,40,815055.48, gold ,Web Browser,Kansas City,,
+CUST-11281,Robin Davis,,39143.39,PLATINUM,In-Store,Kansas City,2024-01-20,
+CUST-11348,Drew Anderson,39,81571.8,Bronze,Mobile App,Dallas,2022-07-05,
+CUST-11209,Jamie Jackson,,69675.73,Gold,In-Store,Charlotte,2025-03-17,
+CUST-10066,Cameron Johnson,55,65116.13,Bronze,In-Store,Denver,2022-03-29,
+CUST-10482,Maya Wilson,,67553.58,Silver,Web Browser,San Antonio,2025-08-25,
+CUST-11290,Noah Martinez,67,44653.21,Bronze,Web Browser,Baltimore,2023-03-15,
+CUST-10277,Cameron Gonzalez,21,36876.28,Bronze,Mobile App,Miami,,
+CUST-10766,Alex Jones,33,74285.55,Silver,Mobile App,Oklahoma City,2023-05-21,
+CUST-10311,Priya Rodriguez,44,56229.99,Bronze,In-Store,Memphis,2025-03-18,WELCOME10
+CUST-10682,Noah Lopez,51,27034.51,Bronze,Web Browser,Portland,,WELCOME10
+CUST-10101,Quinn Brown,58,,Bronze,Web Browser,Raleigh,2023-12-31,FRIEND20
+CUST-11006, Sophia Jackson,52,42756.28,Silver,Mobile App,Fresno,2025-03-30,
+CUST-10508,Dana Johnson,38,68429.81,Silver,In-Store,Phoenix,2023-07-01,
+CUST-11181, Sophia Rodriguez,25,69191.74,Bronze,In-Store,Memphis,,
+CUST-10024,Ethan  Williams,43,79379.52,Bronze,  mobile app,Milwaukee,,
+CUST-11287,Morgan Martinez,21,,Gold,Web Browser,Chicago,2025-09-21,
+CUST-10234,Emma Davis,41,63742.26,Silver,Web Browser,Charlotte,,
+CUST-10413,Taylor Jones,34,61541.83,Bronze,Web Browser,Colorado Springs,2025-04-14,
+CUST-11256,Emma Williams,32,70494.54,Bronze,Mobile App,Tucson,2022-07-20,
+CUST-10128,Jamie Brown,50,52006.98,Silver,Web Browser,Detroit,2023-07-07,WELCOME10
+CUST-11453,Jordan Jackson,37,53621.22,Bronze,Web Browser,Detroit,2023-11-06,FRIEND20
+CUST-10280,Avery Lopez,46,53473.81,Bronze,Mobile App,New York,2024-10-04,
+CUST-10116,Maya Rodriguez,27,76994.28,Bronze,Mobile App,Albuquerque,2022-12-01,
+CUST-10416,Priya Martinez,31,83216.29,Silver,Web Browser,Nashville,2023-06-14,
+CUST-10399,Morgan Gonzalez,39,58887.16,Bronze,Web Browser,Oklahoma City,,FLASH5
+CUST-10963,Taylor Taylor,36,171513.61,Gold,  mobile app,Detroit,2024-04-22,
+CUST-11264,Sam Davis,21,91848.75,Silver,Mobile App,Milwaukee,2025-01-19,FRIEND20
+CUST-10274,Casey Martinez,40,61582.19,Gold,Web Browser,Detroit,2023-06-14,
+CUST-11445,Dana Johnson,40,41537.18,Silver,In-Store,Charlotte,2022-03-08,FLASH5
+CUST-11011,Riley Davis,,160824.98,Bronze,Web Browser,Las Vegas,2024-12-12,
+CUST-10213,Noah Brown,34,,Gold,Mobile App,Philadelphia,2022-06-05,
+CUST-10249,Quinn Lopez,36,39938.98,SILVER,Mobile App,Kansas City,2024-07-22,FLASH5
+CUST-10023,Priya Brown,44,41797.1,Bronze,Web Browser,Houston,2022-09-06,
+CUST-11143,Jordan Lopez,57,30467.72,Bronze,Mobile App,Las Vegas,2022-08-24,
+CUST-10472,Quinn Miller,27,61266.71,Bronze,Mobile App,Detroit,2023-08-29,
+CUST-10976,Morgan Gonzalez,40,84541.58,Gold,Mobile App,Kansas City,2025-07-03,WELCOME10
+CUST-11018,Quinn Anderson,49,106356.57,Gold,In-Store,Jacksonville,2024-08-13,
+CUST-11276,Pat Jackson,69,40233.1,Bronze,Mobile App,Jacksonville,,
+CUST-10991,Maya Moore,47,41773.2,Bronze,In-Store,Phoenix,2024-05-13,
+CUST-10182,Ethan  Thomas,59,42017.23,Silver,  web browser,Minneapolis,2022-10-29,
+CUST-11392,Liam Thomas,21,49579.88,Silver,Mobile App,Las Vegas,,
+CUST-10829,Drew Thomas,55,58842.22,Silver,Mobile App,Charlotte,2022-07-22,
+CUST-10638,Riley Miller,34,72355.33,Silver,Mobile App,San Antonio,2022-09-25,FRIEND20
+CUST-10586,Liam Jackson,60,51863.84,Bronze,Mobile App,New Orleans,2022-05-24,FLASH5
+CUST-10321,Avery Lopez,78,64594.25,Bronze,  web browser,Dallas,,SUMMER_VIP
+CUST-10365,Robin Martin,33,63942.74,Gold,Web Browser,Kansas City,2022-09-26,SUMMER_VIP
+CUST-11386,Sam Rodriguez,69,92689.89,Bronze,Mobile App,Memphis,,
+CUST-10233, Sophia Garcia,23,35207.52,Bronze,Mobile App,Minneapolis,2022-08-10,FRIEND20
+CUST-11211,Riley Anderson,18,60043.47,Silver,In-Store,Milwaukee,,
+CUST-11278,Avery Lopez,36,66952.98,Gold,Mobile App,San Jose,2024-10-07,
+CUST-11404,Avery Anderson,66,89787.58, silver ,Mobile App,San Antonio,2023-08-14,SUMMER_VIP
+CUST-11352,Drew Jones,46,46391.47,Bronze,In-Store,Sacramento,2022-12-22,
+CUST-11129,Quinn Hernandez,32,93125.24,Gold,In-Store,Wichita,,
+CUST-10735,Quinn Hernandez,34,36916.96,Bronze,Mobile App,New York,2022-10-17,
+CUST-10523,Sam Davis,34,,Bronze,Web Browser,Minneapolis,,FLASH5
+CUST-10996,Emma Miller,29,48874.43,Silver,Web Browser,Portland,2022-03-25,
+CUST-11398,Jamie Wilson,36,60088.71,Gold,  mobile app,Jacksonville,2024-11-06,
+CUST-10601,Noah Miller,,76790.32,Gold,Mobile App,Charlotte,2025-10-28,FLASH5
+CUST-11178,Ethan  Martinez,47,59394.87,Bronze,Mobile App,Atlanta,2024-07-18,
+CUST-10437,Cameron Martin,34,58134.95,Platinum,Mobile App,Chicago,2024-12-19,
+CUST-10237,Liam Wilson,43,74940.35,Bronze,  mobile app,Seattle,,
+CUST-11027,Olivia Thomas,35,51216.46, bronze ,Mobile App,Mesa,,
+CUST-10820,Pat Moore,60,62723.26,Bronze,Web Browser,Chicago,2025-01-10,FRIEND20
+CUST-11008,Cameron Rodriguez,31,118282.96,Silver,Mobile App,Boston,2025-08-05,
+CUST-11052,Quinn Rodriguez,42,41691.87,Bronze,Mobile App,Boston,,
+CUST-11160,Olivia Lopez,34,57992.21,Bronze,Mobile App,Colorado Springs,2025-05-20,
+CUST-10841,Liam Martinez,32,54699.09,Bronze,Web Browser,Denver,,
+CUST-11289,Priya Rodriguez,40,64961.7,Bronze,Mobile App,Baltimore,2024-08-27,
+CUST-10059,Noah Brown,,99468.72,Bronze,Mobile App,San Antonio,2023-09-07,
+CUST-10391,Dana Johnson,,142559.52,Bronze,  in-store,Tulsa,2025-09-28,
+CUST-10170,Cameron Anderson,,,Gold,Mobile App,Mesa,2024-05-21,
+CUST-10608,Pat Davis,63,40736.0,Bronze,In-Store,Albuquerque,2025-01-27,
+CUST-10675,Drew Martin,18,37263.39,Bronze,In-Store,Jacksonville,2024-10-27,WELCOME10
+CUST-10423,Liam Lopez,,67778.39,Platinum,  mobile app,Oklahoma City,,
+CUST-10313,Riley Martin,,201676.59,BRONZE,In-Store,Houston,,
+CUST-10206,Robin Davis,39,101748.12,Bronze,In-Store,San Jose,,
+CUST-10632,Drew Jackson,30,81552.7,Silver,Mobile App,Indianapolis,2024-04-15,SUMMER_VIP
+CUST-11055,Robin Lopez,45,65885.39,Bronze,Web Browser,San Francisco,,
+CUST-11111,Jordan Thomas,60,98137.41,Silver,Web Browser,San Diego,,
+CUST-10550,Emma Moore,,128613.88,Gold,Web Browser,Milwaukee,2023-06-13,
+CUST-10367,Noah Anderson,20,87578.12,Gold,Mobile App,Oklahoma City,2024-07-02,WELCOME10
+CUST-10175,Riley Anderson,,42743.41,Bronze,Mobile App,Indianapolis,2025-08-08,
+CUST-11044,Avery Rodriguez,45,32144.71,Silver,  mobile app,Raleigh,,
+CUST-10240,Sam Johnson,38,35739.03,Silver,Mobile App,San Francisco,2023-08-08,FRIEND20
+CUST-10831,Ethan  Moore,54,80986.75,Silver,Mobile App,Charlotte,2022-12-19,
+CUST-11282,Jordan Garcia,57,31084.37,Bronze,Web Browser,Minneapolis,2024-05-14,
+CUST-10381,Drew Hernandez,24,84593.45, bronze ,Mobile App,Los Angeles,,
+CUST-10590,Ethan  Garcia,57,80577.52,Silver,Mobile App,New Orleans,,
+CUST-11296,Jordan Anderson,36,69559.6,Bronze,In-Store,San Diego,2023-06-20,
+CUST-11022,Emma Smith,52,73880.91,Gold,Web Browser,Memphis,2024-11-05,WELCOME10
+CUST-11059,Noah Brown,36,,Bronze,  in-store,Oklahoma City,2023-04-12,
+CUST-10635,Maya Lopez,48,29540.67,Platinum,Mobile App,Memphis,2022-12-04,
+CUST-11013,Dana Gonzalez,,73665.75,Gold,  in-store,Mesa,,
+CUST-10691,Cameron Miller,20,41773.79,Gold,Web Browser,Columbus,2023-05-09,
+CUST-10457,Taylor Lopez,20,849126.76,Bronze,In-Store,Louisville,,
+CUST-11422,Robin Lopez,35,48216.74,Silver,In-Store,Nashville,,
+CUST-10202,Avery Jackson,44,66319.62,Gold,Web Browser,Austin,2023-02-08,WELCOME10
+CUST-11219, Sophia Martin,28,95767.92,Silver,Web Browser,Louisville,,SUMMER_VIP
+CUST-10759,Taylor Martinez,37,32494.05,Gold,In-Store,Omaha,2024-02-25,FRIEND20
+CUST-10887,Sam Wilson,42,53992.11,Bronze,Web Browser,Austin,2023-10-13,
+CUST-10394,Drew Martinez,44,,Silver,Web Browser,Seattle,2024-08-27,FLASH5
+CUST-10605,Olivia Williams,30,87262.87,Silver,  mobile app,Albuquerque,,
+CUST-11036,Riley Moore,22,, silver ,In-Store,Boston,,
+CUST-10821,Sam Thomas,,94611.25,Bronze,Web Browser,Columbus,,
+CUST-10904,Jamie Davis,,103017.34,Bronze,Web Browser,Houston,2024-08-08,
+CUST-10173,Cameron Taylor,50,48688.9,Gold,Web Browser,Tulsa,,
+CUST-10096,Avery Johnson,40,175017.4,Bronze,Web Browser,Houston,2024-11-07,FRIEND20
+CUST-11354,Priya Garcia,63,59116.92,Gold,Mobile App,Sacramento,2022-06-14,
+CUST-10053,Priya Lopez,52,49051.82,GOLD,Web Browser,Philadelphia,2024-10-28,
+CUST-10115,Riley Thomas,28,50677.52,Bronze,In-Store,New Orleans,2025-09-06,
+CUST-10106,Ethan  Gonzalez,28,51034.23,Bronze,In-Store,Baltimore,,
+CUST-11322,Casey Gonzalez,45,30213.96,Silver,Web Browser,Houston,2025-06-12,FLASH5
+CUST-10225,Cameron Hernandez,55,,Bronze,Mobile App,Colorado Springs,2022-05-01,
+CUST-10493,Riley Williams,26,43098.23,Bronze,Web Browser,San Francisco,2024-03-11,FLASH5
+CUST-10194,Casey Martin,45,56670.01,Silver,In-Store,Oklahoma City,2023-05-15,
+CUST-10080,Alex Martinez,18,81570.44,Bronze,Mobile App,Baltimore,2022-09-22,
+CUST-10622,Ethan  Garcia,64,94245.73,Silver,Mobile App,Omaha,,
+CUST-10532,Olivia Martinez,36,36668.01,Silver,Web Browser,Boston,2024-12-12,FLASH5
+CUST-11381,Dana Thomas,,876486.41,Bronze,Mobile App,Portland,2022-12-28,
+CUST-10719,Olivia Hernandez,40,110776.84,Bronze,Mobile App,San Diego,,
+CUST-11121,Morgan Jones,30,106297.1,Bronze,Mobile App,Austin,,
+CUST-10285,Priya Smith,40,39188.41,Bronze,In-Store,Boston,2024-12-24,
+CUST-10021,Quinn Moore,70,67491.69,Bronze,Web Browser,Fresno,2024-06-27,
+CUST-10517,Drew Jones,24,88399.06, gold ,Mobile App,Indianapolis,2025-02-19,
+CUST-10364,Cameron Johnson,32,110442.0,Gold,In-Store,Dallas,2023-02-25,
+CUST-11387, Sophia Moore,56,77211.03,Bronze,Mobile App,San Francisco,,
+CUST-10087,Emma Gonzalez,25,80147.05, silver ,In-Store,Jacksonville,2023-02-03,
+CUST-11136,Taylor Wilson,,130018.62,Gold,Web Browser,Fort Worth,2025-03-25,
+CUST-11402,Quinn Martinez,29,33662.0,Bronze,Mobile App,Las Vegas,,
+CUST-10930,Robin Rodriguez,33,51913.39,Gold,Web Browser,Kansas City,,
+CUST-10955,Cameron Jackson,,89425.55,Silver,Mobile App,Cleveland,2024-02-06,
+CUST-10514,Casey Rodriguez,31,93122.37,Bronze,Web Browser,Phoenix,2024-02-26,
+CUST-10731,Noah Moore,34,135711.17,Silver,  web browser,Indianapolis,2024-12-04,
+CUST-11138,Quinn Anderson,61,86116.8,Bronze,Web Browser,Miami,2024-07-31,
+CUST-11015,Dana Martin,57,73084.07,Gold,Mobile App,Phoenix,,
+CUST-11451,Robin Gonzalez,51,,Bronze,Web Browser,Albuquerque,2022-08-09,WELCOME10
+CUST-11350,Quinn Williams,25,30451.9,Gold,  mobile app,Charlotte,,
+CUST-10625,Avery Jones,48,89668.01,Bronze,In-Store,New Orleans,,FRIEND20
+CUST-11461,Ethan  Moore,45,91105.58,Bronze,Mobile App,Milwaukee,,
+CUST-10268,Sam Gonzalez,41,82945.53,Platinum,  mobile app,Phoenix,2022-09-22,SUMMER_VIP
+CUST-10986,Maya Hernandez,33,76128.66,Silver,Mobile App,Wichita,2024-08-26,
+CUST-10768,Ethan  Garcia,45,85907.34,Silver,Mobile App,New York,2024-04-22,
+CUST-10803,Alex Jackson,36,34885.88,Silver,Mobile App,Atlanta,,
+CUST-10722,Pat Taylor,32,72820.61,Silver,Web Browser,Boston,,
+CUST-10923,Jordan Wilson,51,45589.44,Silver,  web browser,Wichita,,
+CUST-11353,Casey Wilson,48,89076.39,Silver,Mobile App,Baltimore,,
+CUST-10578,Robin Gonzalez,32,69481.57,BRONZE,Mobile App,Indianapolis,,
+CUST-10853,Maya Wilson,56,48037.45,Silver,Mobile App,Oklahoma City,2022-06-01,
+CUST-11411,Alex Johnson,,68048.03,Bronze,Mobile App,Omaha,2024-07-27,
+CUST-10067,Sam Williams,34,70797.56,Platinum,Mobile App,Indianapolis,2023-09-08,SUMMER_VIP
+CUST-10561,Olivia Martinez,41,77845.3,Platinum,In-Store,Philadelphia,,
+CUST-11139,Maya Williams,,58023.47,Silver,In-Store,Colorado Springs,2023-09-18,
+CUST-11050,Sam Moore,42,50967.79,Bronze,In-Store,Seattle,2025-03-16,WELCOME10
+CUST-10209,Jordan Williams,29,89677.88,Silver,Web Browser,Tucson,,
+CUST-11218,Robin Wilson,35,68371.77,Bronze,  in-store,Raleigh,,
+CUST-10011,Avery Garcia,62,,Gold,Mobile App,Detroit,,
+CUST-11417,Alex Smith,38,73771.05, silver ,Mobile App,Tulsa,,FLASH5
+CUST-10993,Maya Jackson,37,32647.76,Platinum,Mobile App,Mesa,2022-04-11,
+CUST-11073,Liam Anderson,37,85834.15,Platinum,Mobile App,Las Vegas,2025-04-19,
+CUST-11241,Maya Smith,47,43418.42,Bronze,Web Browser,Las Vegas,2023-02-10,
+CUST-11377,Sam Davis,65,47222.6,Gold,Mobile App,Omaha,2022-10-07,
+CUST-10978,Alex Hernandez,50,76346.58,Bronze,Web Browser,San Diego,,FRIEND20
+CUST-10973,Emma Jackson,,100355.41,Bronze,Mobile App,Atlanta,2023-04-01,
+CUST-10915,Sam Anderson,18,101293.16,Silver,Web Browser,Boston,2024-02-19,FRIEND20
+CUST-10397,Priya Garcia,30,95837.32,Silver,  web browser,Tucson,,
+CUST-10717,Pat Anderson,33,42837.87,Silver,Web Browser,Indianapolis,2023-10-17,
+CUST-11024,Avery Anderson,73,696956.96, gold ,In-Store,Baltimore,,
+CUST-10097,Priya Anderson,34,62299.69,Gold,Mobile App,Austin,2025-04-05,
+CUST-10267,Jordan Wilson,19,175354.38,Silver,Mobile App,Phoenix,2023-03-03,
+CUST-10302,Robin Gonzalez,56,69509.69,Bronze,Mobile App,San Diego,,
+CUST-10149,Emma Rodriguez,,20966.98,SILVER,Web Browser,Detroit,,
+CUST-10499, Sophia Rodriguez,,114631.58,Bronze,Web Browser,Seattle,2025-08-08,WELCOME10
+CUST-11070,Riley Brown,28,49400.23, silver ,Web Browser,Portland,,
+CUST-11164,Morgan Williams,50,47689.81,Bronze,Web Browser,Indianapolis,,
+CUST-10889,Riley Martin,32,84500.4,Silver,Mobile App,Charlotte,2023-06-23,
+CUST-10511,Dana Taylor,52,100090.42,Bronze,Mobile App,Philadelphia,2023-08-30,
+CUST-10783,Riley Jones,59,40304.44,Platinum,Web Browser,Boston,,
+CUST-10446,Robin Taylor,30,60334.68,Bronze,Web Browser,Columbus,2024-10-17,
+CUST-10330,Casey Williams,38,75637.74,Gold,Mobile App,Louisville,2024-05-19,WELCOME10
+CUST-10581,Maya Rodriguez,46,94979.16, platinum ,Web Browser,Los Angeles,2025-07-20,
+CUST-10418,Sam Wilson,50,27782.88,Silver,Web Browser,Atlanta,2024-06-17,
+CUST-10210,Jamie Taylor,41,61170.6,Bronze,Web Browser,Dallas,2023-06-25,
+CUST-10617,Taylor Williams,21,53224.22,Gold,In-Store,Tulsa,2022-05-21,
+CUST-10205,Dana Miller,18,25481.06,Bronze,Mobile App,New Orleans,2024-04-06,FLASH5
+CUST-10270,Avery Johnson,31,48286.92,Bronze,Web Browser,Colorado Springs,,WELCOME10
+CUST-11087,Ethan  Gonzalez,55,113872.93,Platinum,Mobile App,Oklahoma City,2022-10-22,
+CUST-11368, Sophia Williams,35,64908.39,Bronze,Mobile App,Colorado Springs,2023-06-21,WELCOME10
+CUST-10571,Morgan Jones,42,58794.37,Silver,Mobile App,Dallas,,
+CUST-10565,Dana Brown,34,50443.8,Silver,Mobile App,Milwaukee,,
+CUST-10028,Dana Moore,44,79287.77,Silver,Web Browser,Dallas,,
+CUST-10688,Avery Martinez,41,74397.19,Gold,Mobile App,Wichita,2025-08-22,
+CUST-10676,Sam Smith,33,63750.14,Bronze,Mobile App,Portland,2024-11-26,
+CUST-11093,Priya Martinez,30,117809.24,Silver,  mobile app,Cleveland,2022-04-30,
+CUST-10419,Maya Rodriguez,38,132766.01,Bronze,Mobile App,Louisville,2023-02-09,
+CUST-10329,Jamie Gonzalez,33,,Platinum,Web Browser,New Orleans,,FLASH5
+CUST-10090,Avery Jones,33,27714.95,Gold,Web Browser,Fresno,2022-04-16,
+CUST-11275,Sam Anderson,43,66807.88,Gold,In-Store,Tucson,,
+CUST-10190,Alex Davis,23,80824.64,Silver,Web Browser,Las Vegas,2022-10-12,FRIEND20
+CUST-11155,Noah Williams,36,49690.52, bronze ,Web Browser,San Diego,2023-09-04,
+CUST-10576,Robin Moore,40,,Bronze,In-Store,Fresno,2022-12-10,WELCOME10
+CUST-10972,Liam Johnson,,,Silver,Mobile App,New York,,
+CUST-10894,Liam Wilson,19,22012.35,Bronze,Mobile App,Miami,,
+CUST-11369,Riley Martinez,58,52904.88,Gold,Web Browser,San Francisco,,
+CUST-10602,Noah Martinez,55,,Silver,Mobile App,Sacramento,,
+CUST-11308,Emma Martinez,18,100256.41,Platinum,Mobile App,Denver,,
+CUST-10554,Ethan  Garcia,56,69705.95,Bronze,Web Browser,Miami,2022-04-26,
+CUST-11480,Pat Martinez,23,100752.65,Gold,  in-store,Oklahoma City,2022-09-22,
+CUST-10353,Casey Taylor,28,,Platinum,Web Browser,Albuquerque,2023-03-22,
+CUST-10371,Emma Moore,37,36057.03,Bronze,In-Store,Houston,2022-11-23,
+CUST-10094,Noah Martin,24,43834.84,Gold,Web Browser,Cleveland,,FRIEND20
+CUST-10871,Morgan Brown,50,105129.65,Silver,Mobile App,Austin,2024-10-19,
+CUST-11412,Alex Anderson,53,46707.07,Bronze,Mobile App,Memphis,2023-05-22,FLASH5
+CUST-11382,Riley Hernandez,18,,Bronze,  mobile app,Memphis,2024-03-08,FRIEND20
+CUST-10155,Alex Jones,36,32651.0,Platinum,Web Browser,Philadelphia,2023-08-11,WELCOME10
+CUST-11261,Casey Martinez,49,37796.07,Gold,Web Browser,Sacramento,2022-06-23,
+CUST-10500,Morgan Williams,27,30664.14, bronze ,Web Browser,Memphis,,
+CUST-11303,Morgan Hernandez,49,87557.72,Platinum,Mobile App,Memphis,,FRIEND20
+CUST-11489,Avery Smith,42,33308.82,Gold,Mobile App,Omaha,2025-05-20,
+CUST-10229,Cameron Anderson,18,71476.55,Silver,In-Store,Fort Worth,2025-01-26,SUMMER_VIP
+CUST-10692,Casey Gonzalez,45,81796.94,Bronze,Mobile App,San Francisco,2024-11-18,
+CUST-10228,Quinn Moore,48,27690.72,Gold,In-Store,Minneapolis,2024-09-17,
+CUST-10822,Priya Williams,41,34224.63, platinum ,  mobile app,Sacramento,2023-09-14,
+CUST-11283,Taylor Wilson,23,132601.95,Gold,Mobile App,Columbus,,
+CUST-10360, Sophia Taylor,18,64243.55,Silver,Mobile App,Portland,2022-09-14,
+CUST-11253,Ethan  Williams,31,79586.19, silver ,Web Browser,Fresno,2022-03-16,FRIEND20
+CUST-10451,Jordan Jackson,36,61364.07,Gold,Mobile App,Omaha,,
+CUST-11380,Taylor Lopez,46,77118.99,Platinum,Web Browser,Boston,2022-06-25,
+CUST-11355,Noah Moore,40,84592.98,Silver,Web Browser,Cleveland,,
+CUST-10018,Pat Rodriguez,39,26908.92,Bronze,Mobile App,Los Angeles,,SUMMER_VIP
+CUST-10374,Priya Jones,36,30703.56,Silver,Web Browser,Sacramento,2025-10-17,
+CUST-11405,Dana Rodriguez,,,Platinum,Mobile App,Los Angeles,,
+CUST-11274,Noah Smith,55,56736.56,Silver,Mobile App,Phoenix,,FLASH5
+CUST-11496,Morgan Thomas,,48697.29,Bronze,In-Store,Atlanta,2025-06-08,
+CUST-10256,Jordan Jackson,18,56830.01,Silver,Mobile App,Cleveland,,WELCOME10
+CUST-10799, Sophia Rodriguez,29,95954.37,Bronze,In-Store,Omaha,,FRIEND20
+CUST-10230,Emma Taylor,53,50331.04,Gold,In-Store,Kansas City,2025-05-01,WELCOME10
+CUST-11272,Riley Rodriguez,39,37882.1,Platinum,Mobile App,Detroit,,
+CUST-11442,Sam Anderson,57,159213.49,Silver,Web Browser,San Francisco,,FRIEND20
+CUST-10989,Ethan  Hernandez,38,65138.1,GOLD,Web Browser,Indianapolis,2025-02-04,
+CUST-10091,Noah Gonzalez,41,100424.46,Bronze,Mobile App,Denver,2022-08-06,FLASH5
+CUST-11041,Riley Hernandez,56,120132.6,Gold,Mobile App,Houston,,
+CUST-11463,Emma Jackson,37,62124.58,Bronze,Web Browser,Detroit,2024-10-20,
+CUST-10865, Sophia Johnson,,63666.2,Gold,Mobile App,Cleveland,,
+CUST-10494,Maya Williams,44,68565.22,Gold,Mobile App,San Diego,,
+CUST-10977,Morgan Taylor,29,48051.71,BRONZE,Mobile App,Nashville,2025-07-10,FRIEND20
+CUST-10584,Dana Gonzalez,18,28405.74,Platinum,Mobile App,Minneapolis,2025-08-05,
+CUST-11124,Liam Taylor,21,,Bronze,Mobile App,Memphis,2022-09-28,WELCOME10
+CUST-10389,Priya Rodriguez,32,37116.11, silver ,Mobile App,Los Angeles,,
+CUST-10455,Drew Martin,53,45638.63,Gold,Mobile App,Jacksonville,2025-04-08,
+CUST-10800,Maya Jones,34,47577.79,Silver,In-Store,Columbus,,WELCOME10
+CUST-11376,Casey Miller,32,101708.62,Silver,In-Store,Jacksonville,,SUMMER_VIP
+CUST-10177,Quinn Hernandez,28,25182.63,Gold,Web Browser,San Diego,2023-04-26,
+CUST-10352,Jordan Thomas,,54764.46,Silver,Mobile App,Las Vegas,,SUMMER_VIP
+CUST-11230,Riley Anderson,32,66825.66,Gold,Web Browser,Houston,2023-11-09,
+CUST-10299,Maya Smith,20,105201.12,Gold,Web Browser,Phoenix,2022-07-23,
+CUST-10478,Liam Brown,18,64872.08,Silver,Mobile App,Las Vegas,2024-08-30,
+CUST-11114,Noah Moore,23,27894.32,Platinum,Web Browser,Los Angeles,2024-10-16,
+CUST-10344,Ethan  Brown,29,60143.93, silver ,Web Browser,Seattle,2023-02-17,SUMMER_VIP
+CUST-10860,Avery Williams,64,60681.92,Bronze,In-Store,Wichita,2024-08-24,
+CUST-10563,Liam Garcia,48,52564.72,Platinum,Mobile App,Columbus,,WELCOME10
+CUST-11198,Maya Rodriguez,48,56299.43,Gold,Mobile App,Tucson,2024-05-06,FLASH5
+CUST-11109,Jordan Davis,44,150281.94,Bronze,Web Browser,Omaha,2024-05-09,FRIEND20
+CUST-11206,Quinn Garcia,64,89407.95,Silver,  mobile app,Portland,2024-04-07,
+CUST-10837,Sam Johnson,28,,Silver,Web Browser,Phoenix,2022-08-11,WELCOME10
+CUST-10485,Robin Garcia,39,108594.85,Silver,Mobile App,Raleigh,2025-06-19,
+CUST-10878,Priya Moore,18,34124.4,Gold,Mobile App,Portland,,SUMMER_VIP
+CUST-11435,Morgan Thomas,55,91111.48,Bronze,Web Browser,Portland,2025-09-17,
+CUST-10315,Olivia Martinez,36,72247.68,Gold,Web Browser,Charlotte,,
+CUST-11022,Emma Smith,52,73880.91,Gold,Web Browser,Memphis,2024-11-05,WELCOME10
+CUST-10281,Pat Hernandez,47,64434.9,Bronze,Web Browser,Seattle,,
+CUST-11056,Olivia Lopez,38,116984.33,Bronze,Web Browser,Denver,2025-05-12,
+CUST-10539,Sam Miller,,74180.07,BRONZE,In-Store,Portland,2023-06-05,
+CUST-10421,Ethan  Hernandez,20,55141.98,Bronze,Web Browser,Portland,,
+CUST-11236,Priya Moore,23,32920.22,Bronze,Mobile App,Columbus,,
+CUST-11443,Avery Taylor,51,48885.19,Silver,Web Browser,Kansas City,2025-01-05,
+CUST-10007,Pat Rodriguez,,44287.21,Bronze,Web Browser,Atlanta,,
+CUST-10628,Jamie Davis,28,53098.08,Bronze,Web Browser,Austin,2025-02-09,
+CUST-10013,Ethan  Hernandez,25,721434.08,Bronze,In-Store,Sacramento,2023-07-19,
+CUST-11210,Ethan  Hernandez,,58124.0,Silver,Web Browser,Fort Worth,2024-08-17,
+CUST-10118,Noah Garcia,35,,Gold,Web Browser,Atlanta,,SUMMER_VIP
+CUST-11193,Riley Wilson,61,35547.2,Bronze,Mobile App,Charlotte,,
+CUST-10207,Taylor Smith,28,66079.6,Silver,In-Store,Colorado Springs,2023-04-15,
+CUST-10786,Priya Wilson,38,66312.08,BRONZE,Mobile App,Kansas City,,
+CUST-11074,Olivia Lopez,31,48256.71,Silver,Mobile App,Houston,,
+CUST-11167,Casey Johnson,34,29813.77,Platinum,Web Browser,Dallas,,
+CUST-10342,Sam Smith,44,68530.99,Gold,Web Browser,Seattle,2023-11-24,
+CUST-10088,Noah Martinez,46,902940.06,Gold,Web Browser,Atlanta,2022-08-17,SUMMER_VIP
+CUST-10132, Sophia Lopez,39,35749.35,SILVER,Web Browser,Fort Worth,2024-11-03,
+CUST-10664,Morgan Martinez,,21940.01,GOLD,Web Browser,New Orleans,,FLASH5
+CUST-10239,Priya Brown,41,58859.07,Silver,Web Browser,Las Vegas,2025-03-29,
+CUST-10873,Riley Wilson,38,77496.01,Gold,  mobile app,San Francisco,2022-12-21,
+CUST-10902,Cameron Taylor,43,62447.35,Bronze,Web Browser,Kansas City,,
+CUST-10812,Drew Davis,25,76120.35,Silver,Web Browser,Indianapolis,2022-08-16,
+CUST-11499,Robin Williams,34,49055.24,Bronze,Mobile App,Los Angeles,,SUMMER_VIP
+CUST-10544,Taylor Moore,29,84576.56,Bronze,Mobile App,Columbus,2023-02-19,
+CUST-10579,Noah Williams,46,37309.1,Silver,Web Browser,New Orleans,2025-10-26,
+CUST-11341,Casey Brown,31,190948.62,Silver,Mobile App,Charlotte,2023-02-24,FLASH5
+CUST-10879,Jordan Williams,57,36478.07,Silver,Mobile App,Phoenix,2024-01-29,FRIEND20
+CUST-10529,Liam Martinez,,44364.92,Bronze,Web Browser,Raleigh,,
+CUST-10415, Sophia Moore,42,48288.48,Bronze,Mobile App,Boston,2024-01-16,
+CUST-10666,Robin Davis,44,50559.5,Silver,In-Store,Sacramento,2023-09-04,
+CUST-10456,Pat Thomas,40,68138.61,Silver,Web Browser,Milwaukee,2024-10-25,
+CUST-10137,Noah Williams,31,,GOLD,Mobile App,Louisville,,
+CUST-10103,Olivia Davis,29,41250.54,Gold,Mobile App,Philadelphia,2025-01-24,
+CUST-10095,Taylor Smith,37,60528.32,Bronze,  in-store,Las Vegas,2022-04-24,
+CUST-11476,Riley Smith,39,64818.26,Gold,  in-store,Fresno,2025-09-01,
+CUST-10898,Robin Martin,48,44980.44,Bronze,Mobile App,San Antonio,,
+CUST-11436,Quinn Williams,50,79019.75,Bronze,Mobile App,Omaha,,FLASH5
+CUST-10327,Taylor Thomas,48,78251.03,Platinum,Mobile App,Seattle,2023-11-09,FRIEND20
+CUST-10835,Priya Martin,21,66114.01,Bronze,Web Browser,Jacksonville,,
+CUST-11448,Noah Wilson,,98708.65,Silver,Web Browser,Seattle,2023-09-29,
+CUST-10238,Riley Anderson,18,111510.6,Platinum,Mobile App,Portland,,
+CUST-10312,Jamie Miller,30,23523.98,Bronze,Web Browser,Detroit,2023-03-06,
+CUST-10310, Sophia Jones,39,79835.48, bronze ,  in-store,San Jose,2022-05-19,WELCOME10
+CUST-10749,Cameron Martin,37,,Bronze,Mobile App,New Orleans,2024-07-09,
+CUST-10515,Noah Moore,43,57220.03,Silver,In-Store,New Orleans,2022-09-27,
+CUST-10377,Ethan  Williams,35,43175.23,PLATINUM,Mobile App,Kansas City,2022-09-15,
+CUST-10171,Morgan Smith,31,154797.0,Bronze,In-Store,Sacramento,,SUMMER_VIP
+CUST-11418,Riley Anderson,27,76475.7,Platinum,Mobile App,Houston,2022-04-20,
+CUST-11347,Pat Brown,38,54440.51, silver ,In-Store,Columbus,2025-10-04,
+CUST-10440,Maya Jones,,61260.04,Silver,Web Browser,Wichita,2024-07-13,
+CUST-10528,Sam Smith,40,63841.13,Bronze,Web Browser,Los Angeles,,
+CUST-11214,Emma Garcia,49,148837.9,Bronze,Web Browser,Detroit,2022-07-17,
+CUST-10944,Alex Jones,45,95773.81,Gold,Web Browser,Atlanta,,
+CUST-10777,Dana Thomas,54,46270.88,SILVER,Mobile App,Mesa,,
+CUST-10653,Avery Miller,38,104377.86,Bronze,Web Browser,Cleveland,,
+CUST-11304,Pat Davis,37,69091.6,Bronze,Mobile App,Cleveland,2023-10-14,FLASH5
+CUST-10265,Dana Johnson,33,114525.96,Bronze,Web Browser,Atlanta,2023-09-12,
+CUST-10469,Drew Hernandez,49,,Bronze,Mobile App,Houston,2022-03-28,
+CUST-11048,Sam Anderson,73,52796.19, platinum ,Web Browser,Omaha,2024-09-06,FLASH5
+CUST-10896,Olivia Davis,41,43224.76,Bronze,Web Browser,San Jose,2023-09-18,
+CUST-10255,Casey Jones,24,62008.6,Silver,  mobile app,Nashville,2022-05-02,
+CUST-10762,Alex Johnson,23,63740.27,Silver,Mobile App,Portland,2023-06-27,FRIEND20
+CUST-10398,Avery Lopez,29,94297.62,Bronze,Web Browser,Las Vegas,,
+CUST-10180,Robin Taylor,41,84832.45,Bronze,Web Browser,Minneapolis,2025-05-06,
+CUST-10487,Olivia Jones,45,32844.97,Bronze,Web Browser,Mesa,2024-09-09,
+CUST-11080,Emma Wilson,33,60636.71,SILVER,Web Browser,Phoenix,2022-10-30,SUMMER_VIP
+CUST-10168,Pat Anderson,39,,Bronze,Mobile App,Las Vegas,2023-12-14,WELCOME10
+CUST-11002,Riley Davis,36,, gold ,Web Browser,Houston,2022-10-06,FLASH5
+CUST-11065,Pat Rodriguez,20,157825.0,Bronze,Mobile App,Indianapolis,2025-08-26,
+CUST-10875,Noah Garcia,41,45558.67,Bronze,Mobile App,Memphis,,
+CUST-11430,Dana Taylor,34,169191.72,Bronze,Mobile App,San Diego,2023-04-27,
+CUST-10705,Casey Gonzalez,,96590.61,Silver,Mobile App,San Francisco,,
+CUST-11133,Liam Miller,68,84805.58,Bronze,  web browser,Memphis,2025-08-11,
+CUST-10145,Priya Davis,43,56908.14,Silver,Web Browser,San Francisco,2025-10-18,
+CUST-11457,Maya Hernandez,36,48159.58,Platinum,Mobile App,Houston,2023-10-15,FLASH5
+CUST-11127,Olivia Miller,55,59093.18,Silver,Mobile App,Nashville,2023-05-21,
+CUST-10936,Avery Lopez,55,36247.58,Silver,Web Browser,Chicago,2023-04-16,FRIEND20
+CUST-10888,Riley Johnson,45,76963.24,Gold,Web Browser,Baltimore,,
+CUST-10143,Ethan  Martinez,,56822.8,Silver,Mobile App,Tucson,2023-07-14,
+CUST-11174,Avery Taylor,62,57617.79,Silver,Web Browser,Sacramento,,
+CUST-10847,Taylor Johnson,36,89443.73,Bronze,Mobile App,Sacramento,2024-08-21,
+CUST-11159,Maya Davis,29,51944.34,Bronze,Web Browser,San Antonio,,FRIEND20
+CUST-10092,Quinn Williams,19,,Bronze,Mobile App,Boston,,
+CUST-11235,Morgan Lopez,,64803.85,Silver,Web Browser,San Francisco,2022-03-09,FRIEND20
+CUST-10445,Priya Smith,,64331.59,Silver,Mobile App,Fresno,,
+CUST-10631,Drew Jackson,18,73450.83,Bronze,In-Store,Raleigh,,
+CUST-10208,Sam Johnson,18,57451.26,Bronze,Mobile App,Oklahoma City,2022-05-14,SUMMER_VIP
+CUST-11172,Morgan Garcia,37,77202.95, silver ,Web Browser,Mesa,,
+CUST-11001,Cameron Hernandez,33,58886.24,Silver,Mobile App,Louisville,2022-08-01,
+CUST-11120,Liam Anderson,45,84805.97,Silver,Web Browser,Tucson,2022-05-21,FLASH5
+CUST-10346,Noah Williams,33,, bronze ,  mobile app,Detroit,2024-04-22,
+CUST-11229,Sam Wilson,18,62985.79,SILVER,Mobile App,Phoenix,2023-12-10,FLASH5
+CUST-10480,Pat Hernandez,41,229170.74,Bronze,Mobile App,Milwaukee,2023-07-15,FRIEND20
+CUST-10819,Emma Moore,41,44892.81,Silver,In-Store,Baltimore,2024-08-15,SUMMER_VIP
+CUST-10158,Quinn Wilson,40,73627.98,Bronze,Mobile App,Albuquerque,2024-04-23,
+CUST-11302,Emma Rodriguez,40,86249.55,Bronze,In-Store,Baltimore,,
+CUST-11106,Quinn Hernandez,20,58385.93,BRONZE,Web Browser,Colorado Springs,2023-05-10,
+CUST-11323,Priya Rodriguez,18,71482.86,Gold,Web Browser,Albuquerque,2024-11-18,
+CUST-10475,Emma Wilson,20,48835.86,Gold,Web Browser,Houston,2025-05-04,
+CUST-10797,Morgan Garcia,49,36061.01,Gold,Mobile App,Detroit,2025-08-06,
+CUST-10179,Casey Johnson,26,29897.77, bronze ,In-Store,Houston,2024-11-01,SUMMER_VIP
+CUST-10580,Ethan  Brown,43,41907.22,Silver,Mobile App,Louisville,,
+CUST-11483,Olivia Lopez,49,59812.49,Gold,Mobile App,Seattle,2023-05-23,
+CUST-11116,Taylor Moore,41,69410.56,Platinum,In-Store,Kansas City,2025-07-11,
+CUST-10882,Ethan  Brown,31,33694.42,SILVER,Web Browser,Baltimore,2023-11-07,
+CUST-10832,Liam Smith,,44000.62,SILVER,Mobile App,San Diego,,
+CUST-11288,Morgan Williams,24,68990.89,Bronze,Web Browser,Los Angeles,2024-05-26,
+CUST-10199,Noah Hernandez,51,80160.56,Gold,Web Browser,Jacksonville,2023-09-07,
+CUST-10220,Olivia Davis,34,62616.13,Gold,Web Browser,Kansas City,2024-10-05,
+CUST-10324,Pat Garcia,50,72842.93,Silver,  mobile app,San Antonio,2022-06-15,
+CUST-10296,Pat Hernandez,25,79910.3,Bronze,Mobile App,Phoenix,2024-04-01,
+CUST-11150,Maya Thomas,47,67378.18,Silver,Mobile App,Tulsa,2023-07-12,
+CUST-11295,Maya Lopez,31,37502.7,Bronze,  mobile app,Albuquerque,,SUMMER_VIP
+CUST-10045,Dana Jackson,18,48202.72,Gold,Mobile App,Omaha,,
+CUST-11183,Morgan Taylor,42,150036.07,Platinum,Mobile App,Los Angeles,2022-06-22,
+CUST-10167,Morgan Martin,,57136.05,Gold,Mobile App,Houston,,
+CUST-10323,Alex Gonzalez,48,34904.94,Gold,Web Browser,San Francisco,,
+CUST-10412,Liam Davis,38,41061.9,Bronze,Web Browser,Detroit,2024-04-25,
+CUST-11066,Alex Johnson,36,41509.26,Gold,Mobile App,Louisville,2024-08-31,FLASH5
+CUST-10772,Taylor Brown,21,,Bronze,Web Browser,Oklahoma City,2023-11-15,
+CUST-10290,Olivia Wilson,28,112736.17,Bronze,Mobile App,Indianapolis,,
+CUST-10811,Morgan Miller,40,82935.45,Bronze,Mobile App,San Diego,,SUMMER_VIP
+CUST-11224,Riley Williams,40,77003.39, silver ,Mobile App,Denver,2024-08-18,FLASH5
+CUST-11115,Alex Martin,42,49376.19,BRONZE,Web Browser,Las Vegas,2025-10-26,
+CUST-11299,Alex Anderson,44,74424.9,Silver,In-Store,New Orleans,2023-05-17,
+CUST-10748,Jordan Williams,32,73472.82,Platinum,Web Browser,New York,2022-08-01,
+CUST-10809,Jamie Davis,57,45311.86,Bronze,Mobile App,Fort Worth,2025-08-25,FRIEND20
+CUST-11361,Quinn Wilson,41,99009.33,Silver,Web Browser,Tucson,,
+CUST-10633,Jordan Anderson,30,55334.19,Gold,Mobile App,Wichita,,WELCOME10
+CUST-10598,Liam Williams,36,40484.06,SILVER,Mobile App,Phoenix,,
+CUST-11469,Pat Smith,40,79503.92,Bronze,Mobile App,Fresno,2023-04-29,
+CUST-10086,Taylor Jackson,60,108488.35, bronze ,Mobile App,Albuquerque,2023-02-03,
+CUST-11061,Ethan  Thomas,55,56599.36,Gold,Web Browser,Albuquerque,2023-03-17,
+CUST-10895,Taylor Smith,31,46248.37,Bronze,Mobile App,Omaha,2024-11-07,FRIEND20
+CUST-10287,Dana Jones,38,115930.31,Platinum,Web Browser,New York,2025-04-26,
+CUST-10774,Casey Garcia,38,75180.35,Bronze,Mobile App,Milwaukee,2025-07-09,
+CUST-10604,Emma Rodriguez,41,38115.35,Silver,Mobile App,Atlanta,,
+CUST-10649,Quinn Jackson,28,73646.78,Platinum,  mobile app,Miami,2025-07-13,
+CUST-11019,Casey Moore,34,96364.4, bronze ,Web Browser,Sacramento,,FLASH5
+CUST-11204,Taylor Smith,65,168129.96,Gold,Web Browser,Phoenix,2025-07-05,
+CUST-10473,Emma Garcia,49,80604.43,SILVER,In-Store,Memphis,2023-06-30,
+CUST-11378,Ethan  Williams,39,85493.75,Bronze,Mobile App,Fort Worth,2025-08-03,SUMMER_VIP
+CUST-10965,Olivia Thomas,22,41370.75,Gold,Web Browser,Milwaukee,,
+CUST-10764,Drew Williams,37,,Platinum,Mobile App,Phoenix,2023-11-07,
+CUST-10750,Olivia Taylor,65,273143.22,Bronze,In-Store,Seattle,,WELCOME10
+CUST-10231,Ethan  Davis,65,50946.36,PLATINUM,Mobile App,Memphis,,WELCOME10
+CUST-10967,Casey Davis,44,43892.21,Gold,Web Browser,Philadelphia,2023-11-02,
+CUST-10607,Priya Hernandez,33,62094.63,Bronze,  web browser,San Francisco,,
+CUST-11298,Maya Jones,26,110595.85,Bronze,Mobile App,Fresno,2022-09-15,
+CUST-10374,Priya Jones,36,30703.56,Silver,Web Browser,Sacramento,2025-10-17,
+CUST-10816,Alex Brown,36,116256.89,Gold,In-Store,Los Angeles,2025-01-19,
+CUST-10380,Avery Hernandez,36,56733.33,Silver,Mobile App,Austin,2022-05-01,SUMMER_VIP
+CUST-10951,Dana Williams,36,53280.89,Platinum,Web Browser,Portland,2022-09-24,
+CUST-11455,Cameron Martinez,35,57425.14,Bronze,Web Browser,Phoenix,2022-06-12,
+CUST-10862,Maya Taylor,59,66106.16,Bronze,Web Browser,Philadelphia,,
+CUST-11028,Noah Rodriguez,23,18880.17,Gold,Mobile App,Baltimore,2024-10-22,
+CUST-10439,Avery Lopez,,33382.78,Silver,In-Store,Albuquerque,2025-07-16,
+CUST-10695,Noah Jackson,50,68165.65,Silver,Mobile App,Houston,2024-06-21,WELCOME10
+CUST-10905,Priya Lopez,24,40286.82,Silver,In-Store,Sacramento,,SUMMER_VIP
+CUST-11328,Noah Moore,36,95169.45,Silver,Web Browser,Raleigh,,
+CUST-10278,Morgan Taylor,40,42294.75,Silver,Mobile App,Sacramento,2025-09-08,FLASH5
+CUST-10401,Taylor Moore,56,94451.93,Silver,Mobile App,Seattle,2023-04-08,
+CUST-10354,Liam Anderson,41,53620.09,Bronze,In-Store,San Antonio,2025-04-16,
+CUST-10914,Priya Miller,27,234003.81,Bronze,Mobile App,Fort Worth,2023-12-22,
+CUST-11259, Sophia Garcia,33,62763.0, silver ,Web Browser,Columbus,2023-06-17,
+CUST-11379,Priya Johnson,59,47877.33,Silver,Mobile App,Colorado Springs,,FLASH5
+CUST-11085,Pat Smith,18,40407.07,Gold,Web Browser,Sacramento,2025-02-05,
+CUST-10672,Riley Rodriguez,29,58444.7,SILVER,Web Browser,New York,2022-10-23,
+CUST-10108,Pat Lopez,33,59317.01,Silver,In-Store,Tulsa,,FLASH5
+CUST-10744,Cameron Davis,18,85806.93,Silver,  mobile app,Albuquerque,2023-09-25,FLASH5
+CUST-10859,Avery Johnson,57,45440.67,Silver,Mobile App,Philadelphia,2023-06-30,
+CUST-10738,Alex Martin,,40260.64,Bronze,Web Browser,Chicago,2023-08-08,SUMMER_VIP
+CUST-10961,Olivia Jackson,61,79745.96,Bronze,Web Browser,Los Angeles,,FLASH5
+CUST-10636, Sophia Williams,31,63546.61,Bronze,Mobile App,Oklahoma City,2023-11-14,
+CUST-11460,Maya Davis,44,81867.8,Silver,Mobile App,Columbus,2023-02-17,
+CUST-10763,Quinn Thomas,26,77195.88,Platinum,Mobile App,Dallas,,
+CUST-10677,Avery Martin,,87148.38,Silver,Web Browser,Austin,2024-02-15,SUMMER_VIP
+CUST-10516,Avery Williams,34,,Gold,Web Browser,San Antonio,2025-09-28,
+CUST-10027,Priya Anderson,39,46489.83,Silver,In-Store,Milwaukee,,
+CUST-10623,Sam Davis,18,,Silver,In-Store,Phoenix,2023-09-25,
+CUST-10165,Noah Martin,,,Bronze,In-Store,Nashville,,
+CUST-10471,Olivia Rodriguez,33,88912.17,Bronze,Mobile App,Denver,2023-05-04,
+CUST-11485,Maya Moore,54,87316.2,Silver,In-Store,Minneapolis,2025-04-04,
+CUST-11217, Sophia Wilson,46,97841.32,Bronze,Mobile App,San Jose,2025-01-13,
+CUST-10121,Casey Hernandez,,62151.43, gold ,Mobile App,Las Vegas,2024-07-30,
+CUST-11292,Dana Moore,,,Gold,Mobile App,Detroit,2023-04-23,FLASH5
+CUST-11090,Noah Thomas,28,61291.75,Gold,  in-store,Wichita,,
+CUST-11137,Sam Brown,47,69437.7,Bronze,Web Browser,Indianapolis,2023-07-02,FRIEND20
+CUST-10075,Pat Jackson,46,39801.55, silver ,Web Browser,San Francisco,,
+CUST-10169,Ethan  Wilson,28,76301.64,Bronze,Web Browser,Los Angeles,,SUMMER_VIP
+CUST-11043,Taylor Garcia,,52296.66,Silver,Mobile App,Cleveland,2023-02-26,
+CUST-10545,Alex Garcia,,65729.14,Bronze,  in-store,Baltimore,2023-08-27,WELCOME10
+CUST-10542,Jamie Garcia,,54895.53,Gold,Web Browser,Charlotte,2025-01-16,
+CUST-10465,Sam Thomas,42,36047.91,Silver,Mobile App,Fort Worth,,
+CUST-11192,Sam Miller,34,65618.79,Platinum,Mobile App,Columbus,,SUMMER_VIP
+CUST-11487,Riley Gonzalez,26,84394.18,SILVER,  mobile app,Tulsa,2022-06-13,
+CUST-10660,Robin Williams,48,47846.14,Bronze,Web Browser,Dallas,2023-10-08,
+CUST-10466,Quinn Williams,18,80294.59,Gold,Mobile App,San Jose,2025-07-04,
+CUST-10441,Riley Garcia,68,76159.09,Silver,  mobile app,San Antonio,,
+CUST-11300,Dana Johnson,,87276.58,Bronze,Mobile App,Minneapolis,,WELCOME10
+CUST-10403,Alex Wilson,33,46577.52,Silver,Web Browser,Minneapolis,2024-08-05,SUMMER_VIP
+CUST-10810,Sam Jackson,36,,PLATINUM,Mobile App,Indianapolis,2022-12-04,FRIEND20
+CUST-10050,Maya Thomas,37,63873.18, bronze ,Mobile App,San Jose,2022-06-04,
+CUST-10390,Jordan Rodriguez,30,44244.63,Platinum,  web browser,Seattle,2022-08-18,
+CUST-10040,Morgan Rodriguez,18,,Gold,In-Store,Miami,2022-03-26,
+CUST-10119,Cameron Wilson,63,84478.5,Bronze,  mobile app,Louisville,,
+CUST-10486,Ethan  Martin,20,39668.26,Bronze,Mobile App,New Orleans,2023-12-01,
+CUST-10284,Jamie Jones,53,87444.09,Gold,In-Store,Indianapolis,2023-06-13,
+CUST-10909,Alex Lopez,36,41378.07,Bronze,  web browser,Memphis,2022-03-28,
+CUST-10758,Drew Wilson,,64071.82,Bronze,Mobile App,Kansas City,,
+CUST-11358,Olivia Thomas,33,50312.35,Platinum,  web browser,Louisville,,FRIEND20
+CUST-10308,Maya Miller,47,79705.3, bronze ,  mobile app,Detroit,,FRIEND20
+CUST-11200,Casey Garcia,44,63297.33,Silver,Mobile App,Chicago,2022-06-07,FLASH5
+CUST-11359,Casey Smith,49,50876.92,Gold,Web Browser,Jacksonville,2025-08-12,
+CUST-11401,Riley Taylor,26,62784.66,Silver,Mobile App,Boston,2022-04-21,
+CUST-10503,Alex Thomas,42,78148.85,Platinum,Mobile App,Wichita,,
+CUST-10921,Quinn Taylor,0,30900.55,Bronze,Mobile App,Austin,,
+CUST-10099,Casey Smith,,60427.61,Silver,Web Browser,New Orleans,,
+CUST-10241,Olivia Wilson,50,81084.1,Bronze,Mobile App,Minneapolis,2025-08-11,
+CUST-10680,Drew Wilson,35,48197.85,BRONZE,Mobile App,Philadelphia,,
+CUST-10570,Quinn Taylor,45,112396.81,Bronze,Mobile App,Louisville,,FLASH5
+CUST-10152,Olivia Hernandez,28,93404.25,Bronze,Web Browser,Memphis,2023-08-04,
+CUST-10304,Dana Taylor,,185668.11,Silver,Web Browser,Charlotte,2025-05-07,
+CUST-11118,Jordan Taylor,,87691.02,Silver,Web Browser,Detroit,,
+CUST-11033,Maya Martin,27,59100.75,Silver,In-Store,New Orleans,,
+CUST-10851,Jordan Garcia,27,144376.58,Bronze,Mobile App,San Antonio,,FLASH5
+CUST-10564,Priya Gonzalez,33,61543.72,Silver,Web Browser,Portland,2024-01-14,
+CUST-11267,Pat Brown,47,36818.99,Silver,Web Browser,Chicago,2022-08-02,
+CUST-10216,Morgan Rodriguez,,66315.39,Silver,  mobile app,Tucson,2024-05-22,
+CUST-10275,Priya Brown,23,173206.69,Silver,Mobile App,Austin,2022-09-26,FLASH5
+CUST-10713,Dana Moore,47,36157.59,Gold,Mobile App,Philadelphia,,WELCOME10
+CUST-10729, Sophia Jackson,28,89529.43,Bronze,In-Store,Baltimore,2025-10-27,
+CUST-11016,Taylor Martin,,146565.51,Gold,Web Browser,San Diego,2023-12-12,FLASH5
+CUST-10393,Jamie Jones,34,94668.2,Bronze,Mobile App,Omaha,2024-07-27,
+CUST-11184,Alex Lopez,46,63576.86,Gold,Mobile App,Raleigh,2023-03-01,
+CUST-11004,Avery Lopez,50,56584.6,Silver,Mobile App,Memphis,2024-10-27,SUMMER_VIP
+CUST-10072,Ethan  Taylor,40,91507.08,Bronze,In-Store,Jacksonville,2023-06-11,
+CUST-11338,Jordan Martinez,36,95953.98,Bronze,Web Browser,Raleigh,2022-06-02,
+CUST-11265,Pat Lopez,38,63541.63,Silver,Web Browser,New Orleans,2023-07-25,
+CUST-11049,Alex Jackson,18,64748.11,Bronze,Mobile App,Louisville,2024-10-24,FRIEND20
+CUST-11117,Maya Hernandez,31,46364.07,Silver,Mobile App,Philadelphia,2023-02-10,FRIEND20
+CUST-10583,Liam Lopez,37,64612.57,Bronze,Web Browser,San Francisco,2023-06-28,
+CUST-11148,Drew Anderson,18,,Bronze,  web browser,Fort Worth,2025-04-10,
+CUST-10339,Liam Gonzalez,47,,Bronze,  web browser,Seattle,,SUMMER_VIP
+CUST-10093,Cameron Jones,21,109542.44,Gold,Web Browser,Wichita,2022-11-11,
+CUST-10183,Riley Jackson,,52645.55,Bronze,Web Browser,Boston,,
+CUST-10227,Maya Jackson,48,79117.17,Bronze,Web Browser,Tucson,2023-11-21,
+CUST-10538,Liam Moore,21,94909.73,GOLD,  web browser,Detroit,2023-08-15,
+CUST-10940,Morgan Jackson,44,145626.08,Silver,Web Browser,San Antonio,2024-04-08,
+CUST-10082,Pat Hernandez,33,123014.44,Silver,Web Browser,Indianapolis,2024-04-06,
+CUST-10396,Cameron Martin,69,49846.22,Bronze,In-Store,Dallas,2023-12-20,
+CUST-11189,Alex Johnson,21,78308.08,Silver,Web Browser,Kansas City,,
+CUST-11077,Taylor Smith,35,61817.17,Bronze,Mobile App,Miami,2023-06-11,SUMMER_VIP
+CUST-10006, Sophia Brown,58,82453.63,Gold,Mobile App,Fort Worth,2023-04-28,FRIEND20
+CUST-10668,Emma Garcia,66,65379.46,Silver,  mobile app,Tulsa,,WELCOME10
+CUST-10012,Quinn Lopez,30,44224.62,Platinum,Web Browser,Los Angeles,2024-05-16,SUMMER_VIP
+CUST-10198,Casey Smith,56,47943.4,Bronze,Web Browser,Las Vegas,2022-12-12,
+CUST-10770,Robin Smith,34,74728.11,Silver,Web Browser,Tulsa,2024-05-06,
+CUST-10781,Robin Williams,36,101732.01,Bronze,Web Browser,Colorado Springs,2022-11-27,
+CUST-10702,Priya Miller,58,,Silver,Web Browser,Omaha,,
+CUST-11203,Olivia Martin,38,15192.75,Gold,In-Store,Baltimore,2023-06-16,
+CUST-11389,Cameron Davis,62,123576.53,Silver,Web Browser,Phoenix,,FLASH5
+CUST-11258,Jamie Hernandez,53,105708.26,Gold,Web Browser,Philadelphia,2022-12-13,
+CUST-10026,Emma Wilson,28,42521.6,Bronze,  mobile app,Detroit,2025-04-01,
+CUST-10725,Riley Jones,32,64466.28,Bronze,Mobile App,Memphis,,
+CUST-10718,Jamie Brown,20,33952.29,Silver,Mobile App,Denver,2024-08-07,SUMMER_VIP
+CUST-10139,Olivia Williams,53,29844.21,Bronze,Web Browser,San Francisco,,
+CUST-10376,Alex Lopez,47,,Silver,Web Browser,Kansas City,2023-04-17,
+CUST-10900,Taylor Moore,37,39460.09,Bronze,Mobile App,Fresno,,
+CUST-10985,Jamie Miller,51,24071.08,Silver,Mobile App,Phoenix,2022-08-14,
+CUST-10454,Emma Jones,28,39873.41,Gold,Mobile App,Nashville,2025-02-07,
+CUST-10188,Emma Hernandez,,57456.91,Silver,Mobile App,Omaha,,FLASH5
+CUST-11165,Noah Brown,36,62618.74,Silver,Mobile App,Memphis,,
+CUST-10226,Alex Thomas,18,31599.61,Bronze,Mobile App,Omaha,2023-02-05,FRIEND20
+CUST-10587, Sophia Garcia,65,62432.15,Silver,Mobile App,Columbus,2023-07-21,
+CUST-10712,Morgan Brown,47,62156.0,Bronze,  in-store,Boston,2024-04-09,FRIEND20
+CUST-11255,Taylor Jones,30,43486.35,Silver,Web Browser,Boston,2023-08-30,
+CUST-11243,Sam Moore,45,41692.37,Gold,Web Browser,Houston,2023-01-29,
+CUST-10068,Casey Thomas,51,116178.78,Silver,Mobile App,Atlanta,,
+CUST-10937,Priya Jackson,19,93516.63,Gold,In-Store,Seattle,2025-09-17,WELCOME10
+CUST-10282,Maya Hernandez,58,57423.87,Bronze,Mobile App,Colorado Springs,2022-12-21,
+CUST-11161,Drew Anderson,29,87034.89,Platinum,Mobile App,Phoenix,2025-10-09,
+CUST-10983,Cameron Williams,,63704.62,Bronze,Mobile App,Milwaukee,2025-06-21,
+CUST-11166,Emma Thomas,55,32095.21,Bronze,Mobile App,Los Angeles,2022-03-23,
+CUST-10402,Riley Rodriguez,35,30342.8,Bronze,In-Store,San Diego,,
+CUST-11071,Casey Moore,20,43824.0,Bronze,Web Browser,Charlotte,2024-10-18,
+CUST-10654,Priya Garcia,39,86092.89,Silver,In-Store,Dallas,2022-10-22,
+CUST-10085,Sam Williams,31,137281.42,Bronze,Web Browser,Tulsa,2024-11-30,
+CUST-10444,Priya Miller,40,55482.74,Bronze,In-Store,Tucson,,
+CUST-10129,Olivia Hernandez,26,62227.29,Platinum,In-Store,Indianapolis,2023-11-30,
+CUST-10979,Quinn Moore,48,98704.91,Gold,Mobile App,Phoenix,2023-04-01,WELCOME10
+CUST-11125, Sophia Anderson,18,55441.4,Platinum,Mobile App,Mesa,2022-11-16,
+CUST-11307, Sophia Taylor,45,66787.35,Bronze,Mobile App,Los Angeles,2025-08-25,
+CUST-11099,Quinn Jackson,51,42168.01,Bronze,Web Browser,Boston,,
+CUST-11225,Dana Davis,40,48026.88,Bronze,Web Browser,Philadelphia,2023-12-10,WELCOME10
+CUST-10753,Pat Brown,45,98529.82,Bronze,Mobile App,Chicago,2025-09-28,WELCOME10
+CUST-10074,Jamie Gonzalez,53,47102.0,Gold,Mobile App,Mesa,,
+CUST-10665,Jamie Garcia,30,,Bronze,In-Store,New York,2025-07-29,
+CUST-10698,Ethan  Jones,37,94896.53,Silver,Web Browser,Portland,2025-08-18,WELCOME10
+CUST-10626,Avery Jones,41,31935.09,Silver,  in-store,Philadelphia,2025-06-03,
+CUST-10185,Noah Hernandez,41,32394.88, bronze ,Mobile App,San Diego,2022-05-06,
+CUST-10501,Pat Johnson,49,56232.78,Gold,Mobile App,San Jose,2024-08-10,
+CUST-10408,Riley Davis,,82553.24,Bronze,  mobile app,Wichita,2022-12-03,
+CUST-11026,Taylor Moore,38,123862.19, gold ,Web Browser,Cleveland,,
+CUST-10201,Olivia Garcia,41,54685.75,Gold,Mobile App,Raleigh,,FRIEND20
+CUST-11100,Sam Jackson,31,88913.28,Platinum,Web Browser,Minneapolis,,
+CUST-10060,Priya Martin,53,40461.92,Silver,Web Browser,San Antonio,2024-05-09,
+CUST-11393,Robin Gonzalez,39,,Bronze,Mobile App,Fort Worth,,SUMMER_VIP
+CUST-10070, Sophia Wilson,19,123336.56,Silver,In-Store,Oklahoma City,2022-10-24,SUMMER_VIP
+CUST-10124,Casey Garcia,25,145834.48,Platinum,Mobile App,Philadelphia,2023-12-01,FLASH5
+CUST-11363,Pat Rodriguez,47,,GOLD,  mobile app,San Diego,2024-03-12,FRIEND20
+CUST-10689,Casey Thomas,27,79051.55,Platinum,Web Browser,San Antonio,2024-05-20,
+CUST-11131, Sophia Brown,,93060.46,Gold,  mobile app,Mesa,2024-05-12,
+CUST-10640,Pat Thomas,35,144760.46,Bronze,Web Browser,Charlotte,,
+CUST-10669,Maya Gonzalez,24,102251.57,Gold,Web Browser,Austin,2023-11-08,
+CUST-10555, Sophia Garcia,29,30426.73,Bronze,Web Browser,Los Angeles,,
+CUST-11112,Sam Taylor,39,58808.52,Silver,Web Browser,Minneapolis,,
+CUST-10083,Quinn Jones,34,28997.3,Bronze,In-Store,Tucson,2022-11-03,
+CUST-11321,Pat Wilson,27,107499.52,Silver,Web Browser,Fort Worth,,
+CUST-10588,Maya Martinez,35,137798.49,Bronze,Web Browser,Tucson,,
+CUST-10104,Jordan Thomas,18,54655.13,Platinum,In-Store,San Antonio,2024-06-26,
+CUST-11394,Emma Wilson,19,67010.27,GOLD,Web Browser,Tucson,,
+CUST-10242,Taylor Johnson,23,60156.68,Bronze,Mobile App,Omaha,,
+CUST-11222,Jamie Garcia,62,45356.12,Silver,Mobile App,Columbus,,
+CUST-10699,Robin Jones,41,96594.27,Bronze,Mobile App,Kansas City,2023-04-12,FRIEND20
+CUST-10014,Riley Williams,34,120519.2,Silver,Mobile App,Indianapolis,,FRIEND20
+CUST-10276,Jamie Jones,46,47490.79,Gold,Web Browser,Austin,2024-02-05,
+CUST-10798,Priya Johnson,27,,Gold,In-Store,Tulsa,,
+CUST-11012,Drew Anderson,,62255.7,Platinum,Mobile App,Louisville,2024-06-04,FLASH5
+CUST-10845,Jamie Miller,,62070.91,Gold,Web Browser,Oklahoma City,2022-12-24,FLASH5
+CUST-11196,Dana Williams,29,36624.24,Gold,  mobile app,Sacramento,,
+CUST-10994, Sophia Wilson,41,30521.46,Silver,Mobile App,San Diego,2024-08-03,FLASH5
+CUST-10645,Jamie Gonzalez,49,46568.16,Platinum,  mobile app,Detroit,2023-07-23,SUMMER_VIP
+CUST-10306,Priya Gonzalez,55,178919.83,Bronze,Web Browser,Mesa,,
+CUST-10153,Priya Martinez,38,153262.53,Bronze,Mobile App,Austin,2024-05-30,
+CUST-10043,Drew Williams,33,68352.87,Silver,Mobile App,Philadelphia,2024-02-05,
+CUST-11208,Avery Jackson,43,134223.6,Gold,Mobile App,Seattle,2025-07-20,
+CUST-11449,Dana Lopez,22,86124.53,Gold,In-Store,Memphis,,
+CUST-10195,Dana Gonzalez,24,22345.19,Silver,Mobile App,Mesa,2023-06-01,
+CUST-10507,Robin Johnson,41,33508.74,SILVER,Web Browser,Memphis,2025-04-01,
+CUST-11076,Olivia Miller,25,62346.6,Gold,Mobile App,Indianapolis,2022-08-21,
+CUST-10258,Robin Williams,25,65888.13,Bronze,  in-store,Seattle,2022-07-20,
+CUST-10546,Robin Garcia,49,41574.51,GOLD,In-Store,Tulsa,2025-01-11,SUMMER_VIP
+CUST-10942,Morgan Taylor,25,91589.87,BRONZE,In-Store,Cleveland,2024-03-02,
+CUST-11316,Liam Martinez,35,66149.96,Silver,Mobile App,Charlotte,2023-08-13,
+CUST-10846,Casey Rodriguez,23,37091.44,Bronze,Web Browser,Columbus,2022-03-05,
+CUST-10409, Sophia Anderson,32,69596.53,Bronze,Mobile App,Colorado Springs,,FRIEND20
+CUST-11246,Ethan  Davis,,729414.7,Bronze,Mobile App,Tulsa,2023-06-26,
+CUST-11320,Priya Hernandez,33,56347.56,Gold,Web Browser,Chicago,2023-08-10,
+CUST-10595,Robin Lopez,32,31670.53,Gold,Web Browser,Albuquerque,2022-04-10,SUMMER_VIP
+CUST-10214,Pat Lopez,50,,Bronze,Mobile App,Atlanta,2023-05-07,
+CUST-10295,Maya Johnson,29,50253.7,Platinum,Mobile App,Omaha,2024-08-17,
+CUST-10474,Quinn Rodriguez,,68310.82,Bronze,Web Browser,Columbus,2023-09-21,FLASH5
+CUST-11228,Quinn Moore,24,,Silver,Mobile App,Sacramento,2024-09-28,
+CUST-11270,Jamie Moore,28,68877.27, silver ,Mobile App,Kansas City,2024-09-25,
+CUST-10934, Sophia Brown,37,219895.23,Silver,  web browser,New Orleans,2024-03-16,SUMMER_VIP
+CUST-10600,Taylor Martin,18,47046.19,Silver,Mobile App,Dallas,,
+CUST-11465,Sam Williams,51,69699.41,Gold,Mobile App,San Jose,2025-06-10,
+CUST-11306,Taylor Martin,29,55342.36,GOLD,Web Browser,Cleveland,2023-04-30,
+CUST-10410,Casey Jones,36,62064.26,Gold,Web Browser,Denver,2024-12-12,
+CUST-10259,Cameron Garcia,69,63169.34,Silver,Web Browser,Wichita,2023-11-13,
+CUST-10047, Sophia Wilson,36,62654.97,Bronze,In-Store,Detroit,,
+CUST-11488,Cameron Gonzalez,41,48069.55,Silver,Mobile App,Phoenix,2024-05-13,
+CUST-10929,Quinn Miller,50,53993.4,Silver,Web Browser,Denver,,WELCOME10
+CUST-10679,Riley Wilson,53,752340.09,Silver,  in-store,Atlanta,2024-11-10,
+CUST-10908,Sam Williams,44,70131.72,Gold,Web Browser,Milwaukee,,
+CUST-10350, Sophia Moore,50,47058.8,Platinum,Web Browser,San Francisco,,
+CUST-11237,Priya Martin,56,52898.04,Bronze,Mobile App,Phoenix,,
+CUST-10036,Morgan Anderson,46,74551.3,Silver,In-Store,Houston,,FRIEND20
+CUST-10136,Liam Brown,34,122208.14,Silver,  mobile app,Milwaukee,2025-08-30,
+CUST-10681,Jordan Moore,29,49914.68,Bronze,Mobile App,Charlotte,,
+CUST-10033,Ethan  Jones,19,31199.15,Silver,Mobile App,Milwaukee,2023-10-16,
+CUST-10892,Taylor Wilson,35,69293.39,Gold,Mobile App,Miami,2023-06-07,
+CUST-10566,Noah Moore,56,133715.79,Bronze,Mobile App,Indianapolis,,
+CUST-10594,Alex Brown,23,68612.81,Bronze,Web Browser,Atlanta,2025-05-23,SUMMER_VIP
+CUST-10814,Noah Hernandez,38,48517.64,Bronze,In-Store,Oklahoma City,2022-07-07,WELCOME10
+CUST-10055,Maya Anderson,42,115132.59,Silver,In-Store,Fort Worth,2025-06-03,
+CUST-10337,Olivia Brown,47,79101.18,Gold,Mobile App,Fresno,,
+CUST-11174,Avery Taylor,62,57617.79,Silver,Web Browser,Sacramento,,
+CUST-10463,Alex Jones,42,41011.2,Gold,Mobile App,Memphis,2024-11-13,FRIEND20
+CUST-10533,Pat Davis,36,41159.81,Silver,Mobile App,Fort Worth,,
+CUST-10366,Jordan Davis,41,, silver ,Mobile App,Boston,2023-11-20,
+CUST-10458,Olivia Smith,38,57628.63,Bronze,In-Store,Oklahoma City,2024-04-27,
+CUST-10520,Avery Thomas,18,151110.82,Silver,Web Browser,San Jose,2023-10-04,
+CUST-10655,Dana Brown,46,40301.51,Silver,  web browser,San Francisco,2022-05-07,
+CUST-11329,Robin Miller,58,64477.26,Gold,Web Browser,Jacksonville,2024-08-02,
+CUST-10548,Riley Brown,45,71496.59,Bronze,Mobile App,Baltimore,2022-12-16,
+CUST-11362,Avery Lopez,59,60587.02,Bronze,  mobile app,Indianapolis,2023-09-26,
+CUST-10102,Drew Williams,30,52985.53,Gold,Mobile App,Phoenix,2022-03-20,
+CUST-10459,Casey Brown,39,83341.28,Bronze,Web Browser,Indianapolis,,
+CUST-10161,Jordan Lopez,26,36256.51,Gold,Mobile App,Charlotte,2022-09-15,
+CUST-11484,Riley Wilson,42,127553.07,Bronze,In-Store,Charlotte,2025-08-06,WELCOME10
+CUST-10215,Quinn Wilson,45,98358.31,Silver,In-Store,Fort Worth,2023-09-12,
+CUST-10918,Noah Anderson,,57313.94,Bronze,Mobile App,Jacksonville,,
+CUST-10004,Drew Martinez,39,87846.82,Silver,Mobile App,Fresno,,
+CUST-10479,Priya Martin,,43239.79,Platinum,Web Browser,Portland,2023-03-08,
+CUST-10656,Sam Gonzalez,26,88692.04,Silver,In-Store,San Jose,,
+CUST-11079,Alex Brown,65,59887.19,Bronze,In-Store,Portland,,WELCOME10
+CUST-10765,Avery Smith,36,42792.95,Bronze,Web Browser,Los Angeles,,FRIEND20
+CUST-11158,Jordan Smith,39,86303.74,Bronze,Web Browser,Phoenix,2022-06-25,
+CUST-10328,Drew Williams,32,38691.47,BRONZE,In-Store,Wichita,2022-03-24,FRIEND20
+CUST-11482,Olivia Johnson,,45211.85, bronze ,Mobile App,Charlotte,,
+CUST-11439,Olivia Thomas,43,61240.17,Gold,  web browser,Denver,2025-06-08,SUMMER_VIP
+CUST-10430,Olivia Wilson,45,47449.73,Platinum,In-Store,Denver,2022-11-29,
+CUST-10890,Riley Hernandez,18,45378.71,Silver,Web Browser,San Francisco,,
+CUST-10700, Sophia Jones,50,31791.0,Platinum,Mobile App,Seattle,2024-04-27,
+CUST-11029,Dana Martinez,48,58749.13, bronze ,In-Store,Dallas,,
+CUST-10924,Ethan  Hernandez,32,53902.72,Silver,Web Browser,Seattle,2023-04-10,
+CUST-10037,Avery Jackson,35,80747.26,Bronze,Web Browser,Kansas City,2025-06-24,
+CUST-10828,Taylor Smith,43,55370.34,Bronze,In-Store,Detroit,2025-05-27,
+CUST-10599,Sam Davis,34,52510.59,Silver,In-Store,Sacramento,,
+CUST-10741,Liam Lopez,25,67427.48,Gold,Mobile App,New Orleans,2024-06-05,
+CUST-10886,Liam Rodriguez,46,40340.71,Bronze,Web Browser,Miami,2024-01-25,FRIEND20
+CUST-10146,Noah Moore,18,72185.45,Silver,Web Browser,Las Vegas,,
+CUST-10025,Emma Martinez,25,76024.14,Bronze,Mobile App,Seattle,2023-01-25,
+CUST-10407,Drew Smith,37,24779.64,Silver,Web Browser,Fort Worth,,SUMMER_VIP
+CUST-10913,Noah Jackson,61,105529.41,Gold,Web Browser,Fort Worth,,SUMMER_VIP
+CUST-10497,Dana Lopez,49,44884.75,Bronze,Mobile App,San Jose,,
+CUST-11156,Pat Moore,41,24724.97,Bronze,Mobile App,San Francisco,,
+CUST-11356,Ethan  Davis,23,50579.25,Bronze,Web Browser,San Francisco,,
+CUST-10697,Jamie Jackson,38,75737.53,Platinum,In-Store,Cleveland,,
+CUST-11332,Maya Wilson,45,55125.01,Bronze,In-Store,Portland,2024-08-11,
+CUST-10383,Pat Lopez,40,30936.05,Silver,Web Browser,Los Angeles,2024-07-14,
+CUST-11176,Taylor Brown,18,36237.24,Bronze,Mobile App,Oklahoma City,2025-04-06,FLASH5
+CUST-10912,Maya Brown,21,65667.45,Bronze,Web Browser,Miami,2022-08-07,
+CUST-10724,Quinn Smith,31,117739.51,Gold,Mobile App,Houston,,
+CUST-11042,Casey Thomas,23,35935.5,Gold,Mobile App,Los Angeles,2022-10-08,WELCOME10
+CUST-11034,Robin Martinez,48,89125.44, gold ,Web Browser,Oklahoma City,2022-10-19,
+CUST-11495,Priya Taylor,34,,Silver,In-Store,Sacramento,2025-06-04,
+CUST-11122, Sophia Johnson,48,71412.54,Bronze,Web Browser,Denver,2022-05-07,
+CUST-11360,Jamie Garcia,48,91258.52,SILVER,In-Store,Nashville,2025-03-17,
+CUST-10147,Quinn Davis,26,98454.37, silver ,  in-store,Las Vegas,2022-11-30,
+CUST-11324,Sam Smith,22,68999.08,Bronze,Mobile App,Fresno,2024-07-31,
+CUST-10593,Robin Garcia,43,52679.62,Bronze,  mobile app,Milwaukee,2023-02-26,
+CUST-11082,Jordan Davis,75,30435.29,Silver,Web Browser,Phoenix,2023-02-01,
+CUST-10470,Liam Hernandez,,123968.35,Silver,Mobile App,Denver,2023-07-06,
+CUST-10450,Riley Miller,28,, bronze ,Mobile App,Indianapolis,2024-03-22,
+CUST-10907,Riley Miller,43,52663.54,Bronze,In-Store,Minneapolis,,
+CUST-10707,Robin Williams,35,75923.58,Silver,Mobile App,Mesa,,FLASH5
+CUST-10788,Taylor Miller,36,113228.78,Silver,Mobile App,Phoenix,,
+CUST-10761,Ethan  Lopez,39,180328.47, silver ,Mobile App,San Antonio,,
+CUST-11020,Cameron Thomas,55,56230.77,Bronze,  mobile app,Albuquerque,2024-10-07,
+CUST-10618,Jordan Williams,,51175.07,Silver,Mobile App,New Orleans,,
+CUST-11035, Sophia Lopez,47,31405.01,Platinum,Web Browser,Memphis,2023-12-02,
+CUST-10303,Emma Martinez,22,51749.26,Gold,Mobile App,Oklahoma City,2022-11-09,
+CUST-10784,Taylor Gonzalez,26,59188.81,Bronze,Web Browser,New Orleans,,
+CUST-10710,Emma Thomas,74,59866.97, bronze ,Mobile App,Seattle,,
+CUST-10754,Alex Martinez,50,,Bronze,Mobile App,Memphis,2022-06-29,WELCOME10
+CUST-10747,Riley Taylor,29,26901.7,Silver,  web browser,Las Vegas,2024-01-27,
+CUST-10678, Sophia Miller,34,76464.95,Silver,Web Browser,Denver,2023-04-02,SUMMER_VIP
+CUST-10052,Casey Williams,32,21923.91,Bronze,Mobile App,Fort Worth,,
+CUST-11318,Maya Wilson,38,52479.33,Bronze,Web Browser,Miami,,
+CUST-11458,Jordan Williams,64,66585.72,Gold,Mobile App,San Francisco,,
+CUST-10326,Ethan  Jones,39,48299.83, platinum ,Web Browser,Raleigh,,
+CUST-11101,Robin Williams,44,133485.97,BRONZE,Mobile App,Raleigh,2023-11-24,WELCOME10
+CUST-10429,Riley Gonzalez,50,26961.29,Silver,Mobile App,Wichita,2025-09-28,SUMMER_VIP
+CUST-10557,Emma Garcia,24,88570.43,Gold,Mobile App,Kansas City,2023-10-06,WELCOME10
+CUST-10492,Emma Davis,36,,Silver,  mobile app,Omaha,2023-09-13,FLASH5
+CUST-10078,Maya Jackson,35,64299.5,Bronze,In-Store,Mesa,2025-08-26,SUMMER_VIP
+CUST-11310, Sophia Brown,29,80873.26,Silver,Mobile App,Omaha,,FRIEND20
+CUST-10387,Olivia Gonzalez,54,,Silver,Mobile App,Colorado Springs,2024-08-15,
+CUST-10701,Jamie Smith,41,65004.37,Silver,Mobile App,Denver,,
+CUST-10031,Jordan Martinez,30,91213.26,Bronze,Mobile App,Wichita,,WELCOME10
+CUST-10498,Maya Moore,38,69553.18,Bronze,Web Browser,Los Angeles,2023-12-18,
+CUST-10605,Olivia Williams,30,87262.87,Silver,  mobile app,Albuquerque,,
+CUST-10968,Avery Taylor,40,56104.0,Silver,Web Browser,Colorado Springs,2024-06-09,
+CUST-10098,Taylor Jackson,28,92124.14,Gold,Mobile App,Kansas City,,
+CUST-11314,Liam Wilson,50,33314.72,Platinum,  in-store,Minneapolis,2023-06-16,
+CUST-10221,Morgan Anderson,44,73527.54,GOLD,Web Browser,Atlanta,,FLASH5
+CUST-10432,Jordan Gonzalez,44,46903.02,Silver,Mobile App,Austin,,
+CUST-10338,Drew Thomas,56,61731.17,Bronze,Web Browser,San Francisco,,WELCOME10
+CUST-10126,Riley Williams,39,42375.49,Bronze,Mobile App,Sacramento,2022-03-25,
+CUST-10035,Jordan Martinez,45,62584.9,Bronze,Web Browser,Oklahoma City,2022-10-22,
+CUST-10521,Liam Smith,40,67648.54,Gold,Web Browser,Louisville,2025-10-30,
+CUST-11212,Pat Lopez,32,58537.37,Bronze,Web Browser,Albuquerque,,SUMMER_VIP
+CUST-10034,Avery Gonzalez,61,53313.81,Bronze,Web Browser,New York,2025-02-21,
+CUST-11466,Sam Johnson,,41864.65,Bronze,Mobile App,Nashville,2022-11-15,
+CUST-10535,Jordan Martin,48,59810.38,Bronze,Web Browser,Fresno,2023-07-26,
+CUST-10513,Alex Hernandez,42,54458.2,Gold,Web Browser,Atlanta,,
+CUST-10467,Liam Martinez,39,97442.23,Silver,In-Store,Boston,2025-01-10,
+CUST-10634,Quinn Rodriguez,49,36620.69,SILVER,Mobile App,Fresno,2024-12-01,
+CUST-10776,Riley Smith,27,47102.3,Bronze,Mobile App,San Jose,,
+CUST-11413,Riley Lopez,27,42764.31,Bronze,  in-store,Albuquerque,,
+CUST-11367,Alex Wilson,,79078.16,Gold,Mobile App,Houston,2023-03-03,
+CUST-10647,Taylor Martinez,29,46998.37,Platinum,Web Browser,Raleigh,2024-05-21,
+CUST-10244,Alex Miller,31,,Bronze,Web Browser,Mesa,2024-02-24,
+CUST-11441,Liam Williams,34,86545.02,Silver,Web Browser,Colorado Springs,2023-03-26,
+CUST-10003,Alex Brown,32,37880.75,Bronze,Web Browser,San Diego,2024-12-13,
+CUST-10489,Noah Rodriguez,,72768.02,Gold,Mobile App,Chicago,,
+CUST-11490,Jamie Jackson,46,118343.75,Silver,Mobile App,Jacksonville,2023-08-10,
+CUST-10319,Riley Wilson,21,56055.99,Silver,Mobile App,Cleveland,,
+CUST-11333,Quinn Lopez,53,53516.62,Bronze,In-Store,Oklahoma City,2022-11-07,
+CUST-11249,Robin Garcia,62,121721.19,Platinum,In-Store,Atlanta,,
+CUST-10931,Sam Wilson,41,48298.37,Bronze,Mobile App,Colorado Springs,2022-05-27,
+CUST-10715,Dana Martin,40,30898.69,SILVER,In-Store,San Antonio,2022-09-27,
+CUST-10197,Ethan  Hernandez,37,,Bronze,Mobile App,Oklahoma City,2025-07-01,SUMMER_VIP
+CUST-10223,Morgan Rodriguez,29,64332.28,Platinum,Mobile App,Houston,,
+CUST-10883,Cameron Gonzalez,49,57434.75,Gold,In-Store,Jacksonville,2024-09-08,
+CUST-10048,Jordan Wilson,25,108051.66,Platinum,Web Browser,Milwaukee,2024-06-30,
+CUST-10823,Sam Miller,32,94240.09,Silver,In-Store,Jacksonville,2023-07-23,
+CUST-10122,Maya Jones,44,121551.72,Bronze,Mobile App,San Antonio,,
+CUST-10269,Morgan Hernandez,49,54176.09,Bronze,Web Browser,Cleveland,2022-11-18,
+CUST-11432,Robin Garcia,18,43601.21,Platinum,Mobile App,Memphis,2023-01-18,
+CUST-10720,Morgan Jones,40,96956.33,Silver,Web Browser,Detroit,2024-12-20,
+CUST-10856,Maya Taylor,72,34606.03,Bronze,Mobile App,Indianapolis,,FRIEND20
+CUST-10552,Casey Williams,18,56368.18,Bronze,In-Store,Dallas,2023-08-10,
+CUST-10646,Alex Garcia,34,73888.34,Silver,Mobile App,Wichita,2024-02-27,WELCOME10
+CUST-10709,Maya Gonzalez,,,Gold,In-Store,Dallas,2025-05-29,
+CUST-11168,Dana Lopez,45,49669.15,Silver,  web browser,Dallas,,
+CUST-11170,Jamie Davis,26,49225.79,Silver,Mobile App,Los Angeles,,SUMMER_VIP
+CUST-11468,Maya Davis,55,74903.15,Silver,In-Store,Detroit,,
+CUST-11098,Noah Rodriguez,39,49498.11,Bronze,Web Browser,Raleigh,2025-10-10,
+CUST-10767,Jordan Martin,56,187121.14,SILVER,Web Browser,Miami,2022-04-23,
+CUST-10038,Olivia Jones,48,72747.51,Silver,Web Browser,Nashville,2022-06-27,
+CUST-10650,Taylor Jackson,18,31671.87,Bronze,Mobile App,Boston,2024-01-01,
+CUST-11031,Avery Davis,62,83237.96,Platinum,Mobile App,Tulsa,,
+CUST-10181,Morgan Smith,18,75041.27,Gold,Mobile App,Miami,,
+CUST-10560,Drew Gonzalez,42,77527.81,Bronze,Web Browser,Baltimore,2024-01-07,
+CUST-10949,Jordan Thomas,,53087.34,Bronze,In-Store,Memphis,2023-11-13,
+CUST-10089,Emma Lopez,50,39207.18,Silver,Web Browser,Columbus,,
+CUST-10527,Jordan Taylor,49,40614.02,Bronze,Web Browser,Philadelphia,2022-10-28,SUMMER_VIP
+CUST-11343, Sophia Moore,59,41020.03,Silver,Mobile App,Detroit,2024-03-14,
+CUST-10150,Priya Hernandez,,134479.23,Bronze,In-Store,Wichita,,FRIEND20
+CUST-10683,Emma Taylor,28,191412.43,Platinum,Web Browser,Seattle,,FLASH5
+CUST-11173,Alex Brown,24,62530.42,Bronze,Mobile App,Nashville,2025-07-28,
+CUST-10582,Liam Jackson,32,68216.94,Bronze,In-Store,Los Angeles,,
+CUST-11038,Dana Anderson,57,70946.55,Silver,Mobile App,Wichita,2024-01-31,
+CUST-11294,Robin Anderson,44,57590.73,Bronze,Mobile App,Tucson,,
+CUST-10174,Alex Martin,25,41708.17,Silver,Web Browser,Charlotte,,
+CUST-11047,Drew Wilson,53,68955.29,Bronze,Web Browser,Las Vegas,2023-01-21,
+CUST-11017,Noah Jones,46,70426.49,Bronze,  web browser,New Orleans,,WELCOME10
+CUST-10005,Sam Smith,,53026.59,Bronze,Mobile App,Minneapolis,2025-06-16,
+CUST-10866,Maya Jackson,29,69589.96,Platinum,Web Browser,Denver,,
+CUST-11092,Cameron Garcia,46,83798.82,Bronze,  mobile app,Albuquerque,,
+CUST-10257,Riley Martinez,45,82609.59,Bronze,Mobile App,Louisville,,SUMMER_VIP
+CUST-10881,Quinn Moore,23,114652.69, gold ,Web Browser,Raleigh,2024-10-28,WELCOME10
+CUST-10703,Avery Davis,18,,Silver,Mobile App,Milwaukee,2025-04-19,
+CUST-10369,Maya Davis,58,82099.86,Bronze,Mobile App,Wichita,,
+CUST-10537,Taylor Brown,51,39492.97,Silver,Mobile App,Denver,2023-08-11,
+CUST-10696,Quinn Hernandez,53,37583.25,Bronze,Mobile App,San Diego,,FRIEND20
+CUST-11187,Ethan  Anderson,18,15947.19,Silver,Web Browser,New Orleans,2024-12-31,
+CUST-10684,Sam Jackson,63,,Gold,Web Browser,Omaha,2024-11-25,
+CUST-10431,Riley Wilson,32,75857.76,GOLD,Mobile App,Seattle,2023-08-02,FRIEND20
+CUST-11414,Sam Gonzalez,40,54049.25,Bronze,Mobile App,New York,,
+CUST-10235,Quinn Martinez,38,716281.93,Silver,Mobile App,Columbus,,
+CUST-11045,Noah Johnson,47,100616.45,Silver,Web Browser,Tulsa,2025-06-11,
+CUST-10355,Olivia Miller,39,63102.13, silver ,Mobile App,San Antonio,2025-04-03,
+CUST-11051,Jordan Rodriguez,34,40715.66,Silver,  web browser,Louisville,2024-04-20,
+CUST-10156,Sam Thomas,18,75838.73,PLATINUM,Web Browser,Dallas,,
+CUST-10107,Riley Martin,29,132524.76, silver ,Web Browser,San Antonio,,WELCOME10
+CUST-10620,Alex Moore,26,53650.48,BRONZE,Mobile App,San Diego,2023-08-20,
+CUST-11423,Ethan  Johnson,40,65567.38,Bronze,Web Browser,Indianapolis,,
+CUST-11220,Avery Martin,38,62333.41,Gold,  in-store,Austin,,FLASH5
+CUST-11351,Ethan  Brown,35,,Gold,Mobile App,Austin,2025-02-21,FRIEND20
+CUST-10932,Ethan  Williams,46,34549.34,Silver,Web Browser,Jacksonville,2023-10-15,
+CUST-11331,Priya Martin,18,66846.48,Bronze,Mobile App,Colorado Springs,2022-11-09,
+CUST-10575,Priya Jackson,,45246.29,Bronze,In-Store,Boston,2023-10-04,
+CUST-11110,Emma Thomas,41,83631.99, bronze ,Web Browser,Baltimore,2024-06-04,SUMMER_VIP
+CUST-10452,Alex Wilson,41,49719.39,Silver,Web Browser,Mesa,,
+CUST-10127,Jamie Anderson,,55202.47,Bronze,Mobile App,Albuquerque,2022-05-12,
+CUST-10262,Morgan Rodriguez,25,50465.13,Silver,Web Browser,Omaha,,
+CUST-11426,Riley Thomas,29,,Gold,Mobile App,Mesa,,
+CUST-10880,Avery Wilson,44,47638.24,Silver,Web Browser,Philadelphia,,
+CUST-11201,Emma Davis,39,68866.12,Bronze,In-Store,Sacramento,2025-09-19,
+CUST-11415,Pat Williams,26,,Platinum,Mobile App,Portland,2023-08-12,
+CUST-10757,Alex Gonzalez,34,68674.23,Silver,In-Store,Colorado Springs,2024-10-10,
+CUST-10877,Emma Williams,42,39199.2,SILVER,Mobile App,Tucson,2025-09-07,
+CUST-10524,Riley Smith,36,17829.27,Silver,Web Browser,Fort Worth,2024-12-15,WELCOME10
+CUST-10435,Avery Rodriguez,35,65964.32,Silver,In-Store,San Francisco,,SUMMER_VIP
+CUST-10288,Drew Jones,37,85509.54,Gold,Web Browser,New York,,
+CUST-10755,Maya Martinez,50,70260.83,Silver,Mobile App,Sacramento,,
+CUST-10836,Jamie Jones,38,52210.6,Bronze,Web Browser,Albuquerque,,
+CUST-10370, Sophia Lopez,18,78597.17,Silver,Mobile App,Chicago,2024-12-29,
+CUST-11391,Priya Martin,42,49507.36,Silver,Web Browser,Nashville,,SUMMER_VIP
+CUST-11456,Liam Williams,58,36982.61,BRONZE,Mobile App,Minneapolis,2023-08-28,FLASH5
+CUST-10130,Riley Taylor,21,53157.58,Silver,Web Browser,Atlanta,2022-08-21,
+CUST-10629,Priya Martin,56,51976.39,GOLD,In-Store,San Jose,2024-02-03,
+CUST-11095,Alex Williams,42,64322.33,Bronze,Web Browser,Charlotte,2022-06-22,
+CUST-10160,Noah Taylor,49,90034.47,BRONZE,Mobile App,Houston,,WELCOME10
+CUST-10438,Pat Jackson,66,28102.32,Gold,Web Browser,Memphis,,
+CUST-10029,Avery Jackson,20,114040.92,Bronze,Mobile App,Tucson,,
+CUST-10134,Sam Gonzalez,66,36453.24,Bronze,Web Browser,Denver,2022-12-09,
+CUST-11425,Jordan Anderson,,95605.23,Platinum,Mobile App,New York,2022-05-01,
+CUST-11269,Sam Jackson,21,76913.5,Gold,Mobile App,Wichita,2025-01-20,FLASH5
+CUST-11427,Drew Rodriguez,38,109417.79,Silver,Web Browser,Seattle,,
+CUST-10746,Dana Miller,52,67094.71, silver ,In-Store,San Diego,2025-01-28,FRIEND20
+CUST-11179,Jamie Lopez,37,139190.71,Bronze,Mobile App,Jacksonville,2023-03-08,
+CUST-10359,Alex Garcia,30,118011.83,Bronze,  in-store,Omaha,2024-09-27,FLASH5
+CUST-10849,Riley Wilson,63,90615.95,Silver,In-Store,Detroit,,
+CUST-10172,Jordan Rodriguez,58,32745.55,Gold,Mobile App,Atlanta,,SUMMER_VIP
+CUST-10775,Cameron Gonzalez,26,49927.13,Bronze,  mobile app,Indianapolis,2024-01-11,
+CUST-11349,Avery Williams,40,28998.2,Bronze,Mobile App,Seattle,2025-05-17,
+CUST-10917,Quinn Thomas,18,39651.75,Bronze,Mobile App,Portland,2025-01-21,
+CUST-10657,Taylor Anderson,54,30986.19,Silver,Web Browser,Minneapolis,,
+CUST-11293,Robin Martin,21,,BRONZE,In-Store,Austin,,
+CUST-10549,Morgan Wilson,32,266819.65,Bronze,Mobile App,San Francisco,,
+CUST-11130,Robin Davis,40,69964.8,Bronze,Mobile App,Baltimore,2024-06-05,
+CUST-10192,Liam Williams,,57508.59,Bronze,Web Browser,Cleveland,,SUMMER_VIP
+CUST-10041,Drew Martinez,35,29231.32, silver ,Mobile App,Houston,2022-05-16,WELCOME10
+CUST-10317,Morgan Gonzalez,34,72745.58,Bronze,  web browser,Chicago,2025-05-14,
+CUST-10637,Dana Davis,36,47689.84,Silver,Web Browser,New York,2023-03-07,
+CUST-10893,Ethan  Davis,,85128.6,Bronze,In-Store,San Antonio,,SUMMER_VIP
+CUST-10674,Priya Garcia,22,87605.27,Bronze,Mobile App,Columbus,2025-02-23,SUMMER_VIP
+CUST-11385,Jordan Martin,29,100543.04,SILVER,Web Browser,Charlotte,2024-01-14,WELCOME10
+CUST-11327,Emma Johnson,18,77780.24,Silver,  in-store,Oklahoma City,2022-06-19,
+CUST-10495,Quinn Anderson,39,83212.64,Bronze,Mobile App,Minneapolis,2025-08-07,FLASH5
+CUST-10405,Morgan Gonzalez,47,248471.43,Silver,Mobile App,Austin,,
+CUST-11169,Avery Rodriguez,51,91566.23,Silver,Web Browser,Colorado Springs,,
+CUST-11384,Morgan Gonzalez,43,87169.22, platinum ,Mobile App,Boston,2024-04-28,
+CUST-11365,Riley Miller,29,90580.8,Silver,Mobile App,Boston,2023-10-11,
+CUST-10358,Maya Hernandez,24,45968.0,SILVER,  web browser,Phoenix,2024-12-11,WELCOME10
+CUST-10191,Maya Martin,55,48213.58,Silver,Mobile App,Milwaukee,2024-07-27,WELCOME10
+CUST-10855,Casey Wilson,54,64849.56,Bronze,Mobile App,Omaha,,
+CUST-11060,Robin Brown,65,101852.32,Bronze,Mobile App,Tulsa,2025-04-04,
+CUST-10867,Drew Davis,38,129618.91,Bronze,Web Browser,Atlanta,,
+CUST-10947,Quinn Davis,27,170631.02,Silver,Web Browser,Colorado Springs,,
+CUST-10298,Maya Williams,43,25932.4, silver ,Mobile App,Tulsa,2025-10-09,WELCOME10
+CUST-10547,Priya Gonzalez,71,34800.43,Silver,In-Store,Phoenix,,
+CUST-11053,Riley Gonzalez,29,62840.03,Silver,Mobile App,Charlotte,2025-05-02,
+CUST-10670,Casey Martin,24,86308.29,Platinum,Mobile App,Milwaukee,2023-08-13,
+CUST-11395,Dana Hernandez,,87555.58,Silver,Web Browser,Seattle,,
+CUST-10642,Riley Smith,62,93015.85,Silver,Mobile App,Cleveland,2024-02-11,FRIEND20
+CUST-10252,Emma Jackson,32,,Silver,Web Browser,Charlotte,2024-03-29,
+CUST-10558,Liam Jackson,60,92391.84,Gold,Web Browser,Austin,2022-11-29,
+CUST-10030,Quinn Hernandez,29,45854.02,Bronze,Mobile App,Wichita,,
+CUST-10616,Noah Johnson,57,46735.35,Silver,Mobile App,Los Angeles,,
+CUST-10273,Drew Gonzalez,61,47614.15,Gold,Mobile App,Tulsa,2024-12-31,
+CUST-10648, Sophia Taylor,18,37411.37,Bronze,Mobile App,New York,,
+CUST-10184,Liam Martinez,40,49165.04,Gold,Web Browser,Kansas City,,WELCOME10
+CUST-10386,Sam Jones,49,116080.91,Silver,Mobile App,Jacksonville,2025-06-17,
+CUST-10448,Avery Williams,,53132.94,Gold,  web browser,Jacksonville,2024-11-24,
+CUST-10347,Olivia Gonzalez,34,71728.6,Gold,In-Store,Seattle,2024-11-16,
+CUST-11500,Riley Wilson,47,65490.17,Gold,Web Browser,Minneapolis,2022-07-15,
+CUST-10164,Olivia Rodriguez,18,55113.2,Gold,Mobile App,Columbus,,FRIEND20
+CUST-11431,Dana Garcia,52,107834.83,Silver,Mobile App,Baltimore,,SUMMER_VIP
+CUST-10081,Taylor Garcia,26,75943.3,Silver,Mobile App,San Francisco,,
+CUST-11227,Maya Moore,44,55255.45,Bronze,Mobile App,Austin,2024-10-02,FLASH5
+CUST-10858,Jamie Smith,42,68392.67,Silver,Web Browser,Kansas City,,
+CUST-11452,Casey Martin,49,41824.66,Bronze,Web Browser,Fresno,2024-02-04,
+CUST-11075,Jamie Davis,18,52089.6,Gold,  web browser,Nashville,2022-08-17,SUMMER_VIP
+CUST-10712,Morgan Brown,47,62156.0,Bronze,  in-store,Boston,2024-04-09,FRIEND20
+CUST-10727,Cameron Jackson,41,82666.45,Gold,Mobile App,Seattle,2024-07-31,
+CUST-10592,Noah Smith,18,44797.88,Bronze,Mobile App,Charlotte,2022-12-30,
+CUST-10054,Riley Smith,50,101826.84,Gold,Mobile App,Phoenix,2022-03-21,
+CUST-10659,Alex Lopez,29,47222.16,Silver,Mobile App,Miami,,
+CUST-10790,Quinn Martin,40,58625.0,Bronze,Mobile App,Chicago,2022-09-04,
+CUST-10505,Jordan Williams,63,87657.82,Bronze,  in-store,Dallas,2025-06-04,
+CUST-10728,Maya Martin,42,114863.33,Bronze,Web Browser,Fresno,2025-05-07,WELCOME10
+CUST-11372,Priya Davis,40,126551.76,BRONZE,Web Browser,Tulsa,,
+CUST-10334,Dana Wilson,54,44186.77,Gold,Mobile App,Memphis,,
+CUST-11494, Sophia Hernandez,26,36526.38,Bronze,Web Browser,Colorado Springs,2023-10-27,
+CUST-11479,Morgan Gonzalez,39,217879.06,Silver,Mobile App,Atlanta,2024-11-29,
+CUST-10019,Riley Martinez,,67136.14,Bronze,Web Browser,Oklahoma City,2024-09-21,FRIEND20
+CUST-11091,Jordan Jackson,19,114770.84,Bronze,Mobile App,Albuquerque,2022-05-19,
+CUST-11400,Drew Jackson,18,172253.24,Silver,Mobile App,Fort Worth,,
+CUST-11040,Robin Martin,25,105080.52,Silver,In-Store,Portland,,
+CUST-10522,Noah Hernandez,,64251.11,Silver,Web Browser,San Antonio,2025-01-25,WELCOME10
+CUST-10512,Morgan Taylor,41,,Bronze,Web Browser,Tucson,,
+CUST-11262,Casey Gonzalez,52,90870.78,Bronze,Mobile App,Omaha,,FRIEND20
+CUST-11088,Taylor Lopez,45,,Bronze,  mobile app,San Jose,2024-04-20,FRIEND20
+CUST-10362,Olivia Johnson,36,72553.26,Bronze,Web Browser,Philadelphia,,
+CUST-10157,Noah Smith,33,38787.1,Gold,Mobile App,Baltimore,,
+CUST-10065,Sam Thomas,57,99322.75,BRONZE,Web Browser,Austin,2023-03-03,
+CUST-11108,Jamie Johnson,64,52273.39,Bronze,Mobile App,Oklahoma City,2024-05-23,
+CUST-10100,Emma Brown,20,61583.54,Bronze,Web Browser,Houston,2025-02-07,SUMMER_VIP
+CUST-10349,Dana Smith,44,44964.31,BRONZE,Web Browser,Cleveland,,
+CUST-10779,Dana Anderson,45,178801.7,BRONZE,Web Browser,New Orleans,,
+CUST-10953,Sam Davis,65,128567.75,Silver,Web Browser,Kansas City,,SUMMER_VIP
+CUST-10224,Jordan Wilson,43,53904.64,Silver,In-Store,Milwaukee,2025-08-26,SUMMER_VIP
+CUST-11486,Robin Moore,43,75457.68,Bronze,In-Store,Albuquerque,2024-11-17,FRIEND20
+CUST-10212,Riley Moore,29,164360.37,Bronze,Web Browser,San Jose,,
+CUST-10589,Morgan Davis,48,37014.29,Gold,Web Browser,San Francisco,2022-05-19,
+CUST-10690,Noah Rodriguez,53,51412.17,Gold,In-Store,Portland,2024-07-04,
+CUST-11154,Jamie Taylor,58,53324.74,Bronze,Web Browser,Fort Worth,2024-03-29,
+CUST-10526,Riley Martin,46,41452.15, bronze ,Web Browser,Los Angeles,2024-03-06,
+CUST-10509,Jordan Williams,42,44778.71,GOLD,Web Browser,Louisville,2022-04-01,
+CUST-10551,Dana Thomas,34,40759.36,Platinum,Mobile App,Las Vegas,2025-01-05,
+CUST-11438, Sophia Gonzalez,33,23687.96,Silver,Web Browser,Sacramento,2024-03-06,WELCOME10
+CUST-11344,Taylor Hernandez,26,,Platinum,Mobile App,Tulsa,2024-04-16,
+CUST-10461,Avery Garcia,19,106499.96,Bronze,Mobile App,Minneapolis,2023-06-12,SUMMER_VIP
+CUST-10641,Drew Hernandez,38,74971.15,BRONZE,Web Browser,Phoenix,2023-06-09,
+CUST-10063,Maya Jones,22,58828.53,Platinum,Mobile App,Oklahoma City,2024-11-12,
+CUST-10927,Liam Gonzalez,21,97491.12,Bronze,Mobile App,San Francisco,2025-09-30,
+CUST-10902,Cameron Taylor,43,62447.35,Bronze,Web Browser,Kansas City,,
+CUST-11162,Robin Miller,32,44150.29,Platinum,Web Browser,San Antonio,2023-07-14,
+CUST-10567,Morgan Garcia,52,43025.98,Gold,Web Browser,New York,2024-11-09,
+CUST-10751,Jordan Brown,20,114984.77,Gold,Web Browser,Cleveland,2022-03-03,
+CUST-10813, Sophia Taylor,65,91326.72,Bronze,Mobile App,Tucson,,
+CUST-10825,Pat Smith,20,69428.75,Bronze,  in-store,Tulsa,,FRIEND20
+CUST-11388,Alex Martinez,55,61501.24,Silver,In-Store,Las Vegas,2024-01-24,
+CUST-11428,Olivia Jackson,19,69585.25,Bronze,Mobile App,Fresno,,FRIEND20
+CUST-10056,Avery Thomas,-4,69148.63,Bronze,Web Browser,Atlanta,2025-05-09,FLASH5
+CUST-11315,Priya Thomas,43,30227.98,Silver,Mobile App,Denver,2024-01-07,FRIEND20
+CUST-10863,Priya Gonzalez,34,108442.21,Bronze,  web browser,Mesa,2025-09-02,
+CUST-11057,Ethan  Martinez,35,43354.68,Bronze,Mobile App,San Diego,,
+CUST-11260,Avery Thomas,,86416.96,SILVER,Web Browser,San Antonio,,SUMMER_VIP
+CUST-10621,Jordan Davis,48,57148.8,Silver,In-Store,New York,,SUMMER_VIP
+CUST-10266,Jamie Jackson,49,92208.22,Bronze,Web Browser,Miami,2024-06-22,WELCOME10
+CUST-10840,Ethan  Smith,48,29841.37,Bronze,Mobile App,Denver,2023-05-05,
+CUST-10292,Emma Taylor,53,69889.43,Bronze,Web Browser,Atlanta,,
+CUST-10406,Dana Garcia,46,55299.58,Bronze,Web Browser,Detroit,,
+CUST-10022,Noah Garcia,46,125239.65,Bronze,Web Browser,Kansas City,2025-04-10,
+CUST-10496,Priya Jones,41,,Silver,Mobile App,Boston,2023-07-11,
+CUST-10245,Emma Martin,33,11920.11, bronze ,Mobile App,Sacramento,2022-05-29,
+CUST-11094,Alex Brown,51,65681.54,Bronze,Mobile App,San Jose,2022-06-27,
+CUST-10426,Ethan  Moore,27,100107.2,Silver,Mobile App,Omaha,2024-08-09,
+CUST-10804,Olivia Jackson,34,,Platinum,Web Browser,Baltimore,2023-06-23,
+CUST-11151,Alex Thomas,41,53600.89,Silver,Web Browser,Charlotte,2023-09-09,
+CUST-10464,Taylor Hernandez,34,34809.66, bronze ,Web Browser,Fresno,,
+CUST-10477,Liam Brown,30,53768.83,Silver,In-Store,Charlotte,,
+CUST-11464,Morgan Garcia,18,30232.96,Bronze,Mobile App,New York,2024-09-07,
+CUST-10144,Olivia Martin,61,76210.99,Silver,Mobile App,Tucson,,
+CUST-10843,Emma Anderson,43,52044.38,Bronze,Web Browser,New Orleans,,
+CUST-11081,Jamie Rodriguez,32,55593.32,Bronze,Web Browser,San Francisco,2025-07-18,
+CUST-10901,Avery Thomas,36,70583.36,Gold,Web Browser,San Francisco,,
+CUST-11335,Noah Jackson,,,Bronze,Web Browser,Cleveland,2024-08-06,FRIEND20
+CUST-10833,Sam Martin,36,82881.89,Bronze,Mobile App,Minneapolis,2025-01-20,
+CUST-10372,Olivia Davis,26,,Silver,Web Browser,Dallas,,FLASH5
+CUST-10826,Morgan Thomas,43,75848.62,Silver,Mobile App,Sacramento,,FRIEND20
+CUST-11063,Liam Taylor,39,39443.59,Silver,Web Browser,Colorado Springs,2025-08-19,
+CUST-10138, Sophia Davis,53,90930.66,Gold,Mobile App,Milwaukee,2024-02-14,
+CUST-10988,Pat Anderson,51,52392.98,Bronze,Web Browser,San Antonio,2024-07-21,
+CUST-11498,Drew Lopez,34,88915.88,Bronze,Web Browser,Atlanta,2025-10-10,
+CUST-10189,Casey Anderson,26,57681.86,SILVER,Mobile App,Wichita,,
+CUST-10502,Priya Smith,,91514.42,BRONZE,Web Browser,Fresno,,
+CUST-10808,Jamie Jackson,43,69560.7,Bronze,Mobile App,Tucson,2024-11-17,
+CUST-10624,Avery Jones,35,,Bronze,  mobile app,Fresno,,
+CUST-10980,Dana Williams,,41505.45,Gold,  web browser,Colorado Springs,,
+CUST-11254,Robin Wilson,23,,Bronze,Mobile App,Indianapolis,2024-06-30,
+CUST-10926,Liam Rodriguez,40,,Bronze,Web Browser,Raleigh,2023-09-12,
+CUST-10807,Cameron Jackson,42,50298.29,BRONZE,Mobile App,Colorado Springs,2022-12-09,
+CUST-10661,Olivia Martinez,22,24155.14,BRONZE,  mobile app,Detroit,,
+CUST-10356,Maya Moore,43,102757.2,Bronze,Mobile App,Colorado Springs,2024-04-17,
+CUST-11286,Quinn Martin,33,,Platinum,  web browser,Sacramento,,
+CUST-11231,Quinn Smith,53,42961.25,Silver,Mobile App,Baltimore,2022-06-09,
+CUST-10442,Quinn Smith,42,56403.64,Silver,Web Browser,San Antonio,2022-11-14,SUMMER_VIP
+CUST-11279,Noah Wilson,48,50769.42, bronze ,  web browser,Boston,2025-07-21,
+CUST-11340,Liam Miller,60,28582.33,Bronze,Mobile App,New Orleans,,
+CUST-11180,Drew Lopez,43,38209.13,SILVER,Web Browser,Atlanta,2022-03-08,
+CUST-10392,Jamie Taylor,,88877.02,Gold,In-Store,Boston,2023-11-14,FLASH5
+CUST-10218,Maya Taylor,50,35066.37,Silver,Web Browser,Louisville,2025-05-29,FRIEND20
+CUST-10061,Jamie Martin,23,61061.93,Bronze,Mobile App,Detroit,,
+CUST-10734,Riley Brown,57,82053.99,Gold,Mobile App,Nashville,2024-08-29,
+CUST-10962,Casey Johnson,,136237.39,Bronze,Web Browser,Philadelphia,,
+CUST-10001,Avery Brown,28,,Gold,Mobile App,Portland,2024-05-04,
+CUST-10941,Pat Martinez,,69629.67,Gold,Mobile App,Louisville,,
+CUST-11410, Sophia Smith,34,61093.09,Bronze,Mobile App,Detroit,,FLASH5
+CUST-11014,Olivia Martinez,,54377.49, silver ,Web Browser,Fort Worth,2022-06-20,FLASH5
+CUST-11096,Quinn Miller,18,88082.83,Bronze,Mobile App,Denver,2025-08-01,
+CUST-10763,Quinn Thomas,26,77195.88,Platinum,Mobile App,Dallas,,
+CUST-11325,Dana Hernandez,,79465.29,Bronze,In-Store,Chicago,2025-06-24,
+CUST-11336,Ethan  Thomas,44,72849.15,Silver,Mobile App,Houston,,
+CUST-11470,Noah Jackson,,89733.9,Bronze,In-Store,Los Angeles,,
+CUST-10039,Ethan  Thomas,61,89130.2,Bronze,Mobile App,Memphis,,
+CUST-10236,Olivia Rodriguez,53,81180.22,Bronze,In-Store,Tucson,,
+CUST-11248,Casey Miller,35,47989.5,Platinum,Mobile App,Memphis,,
+CUST-11226,Liam Rodriguez,22,80104.94,Bronze,Mobile App,Tulsa,,
+CUST-11072,Cameron Wilson,24,114114.24,Silver,Mobile App,Tucson,2023-02-01,WELCOME10
+CUST-10848,Jordan Williams,56,54424.06,Bronze,Mobile App,Cleveland,2022-06-09,
+CUST-10644,Jordan Garcia,42,70793.69,Gold,Web Browser,Fresno,,
+CUST-10468,Morgan Johnson,,41293.19,Bronze,Mobile App,Oklahoma City,2022-04-24,
+CUST-10064,Quinn Martinez,53,100573.95,BRONZE,In-Store,Portland,,
+CUST-11145,Pat Thomas,43,71374.46,Silver,  web browser,Fort Worth,2024-06-30,
+CUST-10345,Cameron Anderson,,30543.68,Bronze,Mobile App,Memphis,2023-04-20,
+CUST-11454,Morgan Davis,26,72905.17, bronze ,Web Browser,Cleveland,2024-08-15,
+CUST-10920,Robin Martin,32,49905.93,Bronze,Web Browser,Houston,2025-02-12,
+CUST-10490,Alex Garcia,56,93961.39,Platinum,Mobile App,Fresno,2024-06-15,
+CUST-10015,Maya Taylor,22,71462.0,Gold,Mobile App,Dallas,,
+CUST-10782,Ethan  Miller,47,90723.19,GOLD,Mobile App,Dallas,2024-08-03,
+CUST-11403,Cameron Smith,,80498.47,Gold,Mobile App,Oklahoma City,,
+CUST-10254,Morgan Lopez,35,59502.0,Bronze,Mobile App,Memphis,2023-02-10,FRIEND20
+CUST-11252,Olivia Davis,32,70662.79,Silver,Mobile App,Chicago,,
+CUST-10504,Cameron Jones,55,80319.92,Bronze,Web Browser,New Orleans,2023-01-20,
+CUST-11257,Robin Miller,30,95194.08,Silver,Mobile App,Albuquerque,2022-05-11,
+CUST-10186,Emma Anderson,30,48533.44,Gold,Web Browser,Cleveland,,FLASH5
+CUST-10651,Avery Anderson,35,39944.98,Gold,Web Browser,Cleveland,2022-10-22,
+CUST-10935,Dana Johnson,52,52388.39,Gold,Mobile App,Chicago,2023-05-31,
+CUST-10113,Pat Jones,24,39733.65,Bronze,Mobile App,Detroit,,FLASH5
+CUST-10568,Drew Gonzalez,36,30698.23,Bronze,Mobile App,Chicago,,
+CUST-10974,Cameron Davis,44,57688.54,Bronze,Web Browser,Milwaukee,2025-01-05,WELCOME10
+CUST-11126,Quinn Jones,37,39733.2,Bronze,  mobile app,Albuquerque,,FRIEND20
+CUST-11478,Maya Wilson,31,41424.06,Bronze,  mobile app,New York,2025-03-16,
+CUST-11330,Jordan Anderson,27,26134.78,BRONZE,Web Browser,San Diego,,
+CUST-10943,Cameron Jones,,111051.01,Bronze,In-Store,Milwaukee,,WELCOME10
+CUST-10518,Morgan Jackson,47,63289.38,Bronze,Web Browser,Louisville,2024-09-05,
+CUST-10685,Sam Miller,48,86841.06,Gold,Mobile App,Omaha,2022-07-23,FRIEND20
+CUST-11233,Noah Wilson,42,83828.72,Bronze,Mobile App,Seattle,2023-10-20,
+CUST-10125,Alex Jones,24,66520.29,GOLD,Mobile App,Phoenix,2024-01-28,FRIEND20
+CUST-10131,Noah Johnson,,92339.72,Silver,Web Browser,Atlanta,,
+CUST-10844,Priya Gonzalez,40,38712.79,Bronze,Mobile App,Charlotte,,
+CUST-11149,Emma Thomas,38,84458.79,Bronze,Web Browser,San Diego,,WELCOME10
+CUST-10984,Liam Gonzalez,28,68567.47,Silver,Web Browser,Minneapolis,2022-12-05,
+CUST-10309,Ethan  Davis,62,82620.25,Silver,Web Browser,New York,2024-03-19,
+CUST-10704,Alex Anderson,25,166232.49,Silver,Mobile App,Colorado Springs,,
+CUST-10559,Avery Wilson,28,71522.44, bronze ,Web Browser,San Jose,,
+CUST-10615,Emma Lopez,42,56184.21,Bronze,Mobile App,New Orleans,,WELCOME10
+CUST-10742,Avery Anderson,31,129707.47,Bronze,Web Browser,Charlotte,2023-06-08,
+CUST-10283,Dana Hernandez,46,84445.41, gold ,Mobile App,Louisville,,
+CUST-10928,Maya Jones,33,28021.3,Bronze,  mobile app,Minneapolis,,SUMMER_VIP
+CUST-10110,Pat Thomas,19,,Bronze,Web Browser,Jacksonville,2023-09-12,
+CUST-10939,Sam Anderson,56,54552.43,Bronze,In-Store,New Orleans,2023-09-26,
+CUST-10382,Alex Moore,33,53737.76,Gold,Web Browser,Fort Worth,,
+CUST-11462,Taylor Wilson,51,61855.61,Bronze,Mobile App,Fort Worth,,
+CUST-10956,Priya Lopez,29,,Bronze,Mobile App,Fresno,2025-06-15,SUMMER_VIP
+CUST-10534,Casey Anderson,23,40388.44,Silver,Mobile App,Denver,,SUMMER_VIP
+CUST-10597,Taylor Thomas,37,66638.34,SILVER,Web Browser,Phoenix,2023-09-01,
+CUST-10577,Cameron Lopez,70,51053.06,Silver,Mobile App,Las Vegas,2024-09-25,FLASH5
+CUST-11407,Jordan Martinez,36,73771.26,Bronze,Mobile App,Phoenix,,
+CUST-10109,Robin Garcia,50,71915.55,Platinum,Mobile App,Atlanta,,
+CUST-11250,Dana Anderson,39,48306.29,Silver,Web Browser,Kansas City,,
+CUST-10585,Emma Gonzalez,46,112979.57,Gold,In-Store,New Orleans,2022-06-02,
+CUST-11277,Maya Garcia,57,47316.38,Bronze,  web browser,New York,,
+CUST-10079,Jordan Brown,,87640.21,Bronze,Web Browser,Raleigh,2024-01-03,SUMMER_VIP
+CUST-11197,Avery Williams,,129817.4,Silver,Web Browser,Jacksonville,2024-05-22,
+CUST-10663,Dana Taylor,,69854.7, silver ,Web Browser,Oklahoma City,2024-04-03,
+CUST-10491,Pat Smith,28,57418.78,Gold,Web Browser,Kansas City,2025-09-20,
+CUST-11419,Sam Davis,44,93525.01,Bronze,Web Browser,Phoenix,2023-10-06,
+CUST-11105,Liam Hernandez,32,40032.37,Platinum,Web Browser,Tucson,,
+CUST-10251,Casey Taylor,,61780.67,Bronze,Web Browser,Kansas City,2022-04-10,WELCOME10
+CUST-10609,Pat Moore,59,43598.56,Bronze,Web Browser,Houston,,
+CUST-10162,Noah Garcia,45,70230.61,Bronze,Mobile App,Memphis,2022-04-05,
+CUST-11157,Jordan Anderson,35,64080.36,Gold,Web Browser,Fort Worth,,
+CUST-10476,Robin Williams,18,35952.37,Bronze,Mobile App,Albuquerque,2022-10-24,
+CUST-10869,Jordan Martin,43,86454.27,Silver,Web Browser,New York,2024-09-24,
+CUST-11062,Noah Wilson,25,109176.77,Bronze,In-Store,Omaha,,
+CUST-10981,Noah Brown,26,,BRONZE,Mobile App,Charlotte,2022-04-09,WELCOME10
+CUST-11064,Cameron Rodriguez,43,41471.71,Silver,Mobile App,Las Vegas,2024-04-15,FRIEND20
+CUST-10017,Robin Moore,38,,Silver,Mobile App,Charlotte,2023-02-11,SUMMER_VIP
+CUST-11234,Cameron Garcia,52,34399.47,Bronze,Web Browser,Memphis,2022-05-03,FLASH5
+CUST-10801,Jamie Martinez,35,96579.02,Silver,Mobile App,Jacksonville,,
+CUST-11195,Noah Rodriguez,24,39978.22,Platinum,Mobile App,Milwaukee,,FLASH5
+CUST-11238,Liam Davis,34,53175.0,Bronze,Web Browser,Philadelphia,2022-05-18,
+CUST-11037,Drew Jackson,18,,Bronze,In-Store,Albuquerque,2023-08-24,
+CUST-10874,Olivia Jackson,18,49060.08,Bronze,Web Browser,Louisville,2025-04-11,
+CUST-11067,Avery Thomas,48,32766.07,Silver,Mobile App,Mesa,,
+CUST-11119,Alex Anderson,51,52031.13,Platinum,Mobile App,Portland,2024-08-28,
+CUST-10553,Robin Martin,,45048.16,Platinum,Web Browser,Boston,,
+CUST-10998,Cameron Moore,34,79476.15,SILVER,  mobile app,Miami,2025-09-16,
+CUST-10793,Avery Thomas,31,37039.72,BRONZE,Web Browser,Baltimore,2024-04-22,
+CUST-10796,Noah Jones,25,93797.91,Bronze,  mobile app,Sacramento,,
+CUST-11383,Sam Hernandez,38,56821.9,Bronze,Mobile App,San Diego,,WELCOME10
+CUST-10483,Ethan  Garcia,33,56377.33,Bronze,Mobile App,Boston,2023-08-24,WELCOME10
+CUST-10248,Morgan Brown,42,34369.31,GOLD,Mobile App,Atlanta,2025-03-31,WELCOME10
+CUST-10572,Riley Brown,41,66286.0,Silver,Mobile App,Kansas City,2023-12-12,
+CUST-11171,Jordan Anderson,40,23020.64,SILVER,Web Browser,Albuquerque,2023-01-06,
+CUST-10827,Avery Lopez,43,55105.36,Bronze,  mobile app,Cleveland,2024-01-28,FLASH5
+CUST-10916,Taylor Smith,59,82650.15,Gold,Web Browser,Kansas City,2024-12-09,
+CUST-11205,Cameron Rodriguez,,72574.3,Bronze,Mobile App,Baltimore,2022-04-17,
+CUST-10773,Cameron Moore,26,79055.65, bronze ,In-Store,San Jose,,
+CUST-10284,Jamie Jones,53,87444.09,Gold,In-Store,Indianapolis,2023-06-13,
+CUST-11083,Liam Thomas,18,38710.84,Bronze,Web Browser,Charlotte,2024-03-29,
+CUST-11147,Sam Hernandez,58,54233.05,Silver,Web Browser,Omaha,2024-02-25,FRIEND20
+CUST-10417,Jamie Miller,28,45419.1,Bronze,Mobile App,Austin,2023-02-23,
+CUST-10611,Quinn Thomas,40,39637.75,Gold,In-Store,Sacramento,,
+CUST-10569,Jordan Miller,74,72053.04,Bronze,Mobile App,Philadelphia,,
+CUST-11409,Morgan Gonzalez,70,93660.5,Bronze,Mobile App,Fresno,,
+CUST-11280,Morgan Thomas,46,91750.7,GOLD,  web browser,New York,2024-09-03,
+CUST-11444,Dana Jackson,47,55959.67,Gold,Mobile App,Boston,,
+CUST-11103,Ethan  Smith,25,95843.08,Silver,Mobile App,Charlotte,2024-10-26,
+CUST-10335,Pat Miller,29,46620.94,Bronze,  in-store,Baltimore,2022-04-08,
+CUST-10049,Liam Brown,34,132623.06,Bronze,In-Store,San Jose,,FRIEND20
+CUST-11373,Liam Hernandez,27,42331.78,Silver,Mobile App,Los Angeles,,
+CUST-10541,Robin Martin,27,,Gold,Mobile App,Atlanta,,
+CUST-10686,Casey Martinez,42,102362.21,Bronze,In-Store,New Orleans,,
+CUST-10627,Robin Thomas,43,63792.99,BRONZE,In-Store,Louisville,,
+CUST-11239,Priya Garcia,39,149815.85,Gold,Mobile App,Portland,2024-11-19,
+CUST-10062,Maya Smith,30,51420.43,Silver,In-Store,Colorado Springs,2025-07-19,
+CUST-10271,Jordan Miller,40,84761.95,Gold,  mobile app,Boston,2023-09-21,
+CUST-10243,Riley Williams,38,34117.06,Gold,Mobile App,Mesa,2023-08-16,FRIEND20
+CUST-11194,Casey Martinez,48,127676.25,Bronze,Mobile App,Mesa,,
+CUST-10925,Sam Williams,,28946.96,Silver,In-Store,Miami,2022-11-13,
+CUST-10673,Alex Miller,50,70811.71,Bronze,Web Browser,San Antonio,2022-06-29,
+CUST-10643,Pat Smith,27,69626.57,Silver,Web Browser,Miami,2022-10-13,
+CUST-10966,Avery Taylor,46,,Bronze,  web browser,Seattle,2022-04-23,
+CUST-10864,Morgan Martinez,35,61671.99,Gold,Mobile App,Chicago,2022-06-15,SUMMER_VIP
+CUST-11207,Morgan Moore,48,114828.4,Silver,Mobile App,Dallas,,
+CUST-10163,Casey Garcia,45,50725.18,Silver,Mobile App,Omaha,,
+CUST-10959,Robin Miller,45,34062.33,Bronze,Web Browser,Los Angeles,,
+CUST-10447,Pat Johnson,48,104293.93,Silver,Mobile App,Baltimore,,
+CUST-10982,Priya Jones,46,57780.99,Bronze,In-Store,Raleigh,2025-07-13,
+CUST-10785,Dana Jones,46,136584.42,Bronze,Web Browser,Omaha,,
+CUST-11232,Priya Davis,20,187938.26,Bronze,Mobile App,Boston,,
+CUST-10556,Olivia Martinez,42,85938.65,Platinum,Web Browser,Omaha,,
+CUST-10272,Taylor Lopez,47,50609.08,Silver,Web Browser,Philadelphia,,
+CUST-11474,Alex Davis,19,,Gold,Mobile App,Memphis,2024-03-17,
+CUST-10264,Taylor Brown,52,68417.71,Bronze,Web Browser,Detroit,,FLASH5
+CUST-10414,Dana Smith,38,99721.64, bronze ,Web Browser,Detroit,2022-12-14,
+CUST-11319,Emma Gonzalez,48,47523.9,Gold,  web browser,Miami,,
+CUST-11420,Taylor Martinez,41,66619.7,Silver,Web Browser,Fresno,2025-08-08,
+CUST-11345,Sam Wilson,26,34738.39,Gold,Web Browser,Sacramento,,
+CUST-11188,Casey Davis,44,139747.38,Gold,In-Store,Miami,2023-03-26,
+CUST-10740,Jamie Rodriguez,26,78845.48,Silver,Mobile App,Charlotte,,FRIEND20
+CUST-11242,Avery Hernandez,31,75893.54,Bronze,Mobile App,Indianapolis,2023-04-18,
+CUST-10997,Riley Miller,45,136648.26,Silver,Mobile App,Indianapolis,2022-12-27,
+CUST-10778,Priya Hernandez,49,27982.02,Bronze,Mobile App,Detroit,2023-08-28,FLASH5
+CUST-10990,Jordan Williams,44,40933.38,Bronze,  web browser,Albuquerque,2024-05-22,
+CUST-10933,Ethan  Jackson,44,, silver ,Web Browser,Fresno,2023-01-09,FLASH5
+CUST-10995,Drew Jackson,45,73070.34,Silver,Mobile App,Oklahoma City,,
+CUST-10818,Jamie Hernandez,40,78005.36,Bronze,Mobile App,Austin,2022-08-20,FLASH5
+CUST-10484,Casey Jones,43,51713.33,Gold,Mobile App,Phoenix,2024-06-14,
